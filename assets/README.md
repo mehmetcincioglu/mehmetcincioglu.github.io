@@ -1,0 +1,1 @@
+Site gorselleri bu klasordedir.
