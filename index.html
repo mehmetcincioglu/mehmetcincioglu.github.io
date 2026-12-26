@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude AI ve GitHub | Mehmet Cincioğlu</title>
+<meta name="description" content="Mehmet Cincioğlu'nun yayıma hazırlanan Claude AI ve GitHub rehberi: 13 bölüm, 3 uygulama projesi. Yayımlanınca haber almak için listeye katılın.">
+<meta property="og:type" content="book">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Claude AI ve GitHub | Mehmet Cincioğlu">
+<meta property="og:description" content="Sıfırdan ileri seviyeye başucu rehberi. Yakında yayımlanıyor.">
+<!-- Alan adını aldıktan sonra bu üç satırın yorumunu kaldırın:
+<link rel="canonical" href="https://mehmetcincioglu.com.tr/">
+<meta property="og:url" content="https://mehmetcincioglu.com.tr/">
+<meta property="og:image" content="https://mehmetcincioglu.com.tr/assets/og.jpg">
+-->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "name": "Claude AI ve GitHub", "alternativeHeadline": "Sıfırdan ileri seviyeye başucu rehberi", "author": {"@type": "Person", "name": "Mehmet Cincioğlu"}, "inLanguage": "tr", "numberOfPages": 320, "creativeWorkStatus": "Yayıma hazırlanıyor", "keywords": "Claude AI, GitHub, Git iş akışları, büyük dil modelleri, yazılım otomasyonu"}</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Merriweather:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Inter,system-ui,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}.fixed{position:fixed}.absolute{position:absolute}.inset-0{inset:0}.inset-x-0{left:0;right:0}.top-0{top:0}.top-16{top:4rem}.z-40{z-index:40}.mx-auto{margin-left:auto;margin-right:auto}.mb-5{margin-bottom:1.25rem}.mt-1{margin-top:.25rem}.mt-10{margin-top:2.5rem}.mt-12{margin-top:3rem}.mt-16{margin-top:4rem}.mt-2{margin-top:.5rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-16{height:4rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-full{height:100%}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-\[92vw\]{width:92vw}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-6xl{max-width:72rem}.max-w-lg{max-width:32rem}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.cursor-pointer{cursor:pointer}.list-decimal{list-style-type:decimal}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.grid-cols-\[8rem_1fr\]{grid-template-columns:8rem 1fr}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-10{gap:2.5rem}.gap-12{gap:3rem}.gap-14{gap:3.5rem}.gap-2{gap:.5rem}.gap-3{gap:.75rem}.gap-5{gap:1.25rem}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-cizgi>:not([hidden])~:not([hidden]){--tw-divide-opacity:1;border-color:rgb(229 225 216/var(--tw-divide-opacity,1))}.scroll-smooth{scroll-behavior:smooth}.whitespace-pre-line{white-space:pre-line}.rounded{border-radius:.25rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.border{border-width:1px}.border-2{border-width:2px}.border-y{border-top-width:1px}.border-b,.border-y{border-bottom-width:1px}.border-l-4{border-left-width:4px}.border-t{border-top-width:1px}.border-cizgi{--tw-border-opacity:1;border-color:rgb(229 225 216/var(--tw-border-opacity,1))}.border-kiremit{--tw-border-opacity:1;border-color:rgb(217 119 6/var(--tw-border-opacity,1))}.border-lacivert{--tw-border-opacity:1;border-color:rgb(30 41 59/var(--tw-border-opacity,1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225/var(--tw-border-opacity,1))}.border-slate-500{--tw-border-opacity:1;border-color:rgb(100 116 139/var(--tw-border-opacity,1))}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199/var(--tw-bg-opacity,1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235/var(--tw-bg-opacity,1))}.bg-kagit{--tw-bg-opacity:1;background-color:rgb(250 249 246/var(--tw-bg-opacity,1))}.bg-kagit\/95{background-color:hsla(45,29%,97%,.95)}.bg-kiremit{--tw-bg-opacity:1;background-color:rgb(217 119 6/var(--tw-bg-opacity,1))}.bg-lacivert{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.object-cover{-o-object-fit:cover;object-fit:cover}.p-2{padding:.5rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-10{padding-top:2.5rem;padding-bottom:2.5rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-20{padding-top:5rem;padding-bottom:5rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-20{padding-bottom:5rem}.pl-4{padding-left:1rem}.pl-5{padding-left:1.25rem}.pl-6{padding-left:1.5rem}.pt-28{padding-top:7rem}.pt-5{padding-top:1.25rem}.text-center{text-align:center}.text-right{text-align:right}.font-sans{font-family:Inter,system-ui,sans-serif}.font-serif{font-family:Merriweather,Georgia,serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.italic{font-style:italic}.leading-loose{line-height:2}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15/var(--tw-text-opacity,1))}.text-camgobegi{--tw-text-opacity:1;color:rgb(14 116 144/var(--tw-text-opacity,1))}.text-kagit{--tw-text-opacity:1;color:rgb(250 249 246/var(--tw-text-opacity,1))}.text-kiremit{--tw-text-opacity:1;color:rgb(217 119 6/var(--tw-text-opacity,1))}.text-lacivert{--tw-text-opacity:1;color:rgb(30 41 59/var(--tw-text-opacity,1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop\:bg-slate-900\/60::backdrop{background-color:rgba(15,23,42,.6)}.hover\:border-lacivert:hover{--tw-border-opacity:1;border-color:rgb(30 41 59/var(--tw-border-opacity,1))}.hover\:bg-amber-500:hover{--tw-bg-opacity:1;background-color:rgb(245 158 11/var(--tw-bg-opacity,1))}.hover\:bg-lacivert:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.hover\:text-kagit:hover{--tw-text-opacity:1;color:rgb(250 249 246/var(--tw-text-opacity,1))}.hover\:text-kiremit:hover{--tw-text-opacity:1;color:rgb(217 119 6/var(--tw-text-opacity,1))}.disabled\:cursor-not-allowed:disabled{cursor:not-allowed}.disabled\:opacity-50:disabled{opacity:.5}@media (min-width:640px){.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:flex-row{flex-direction:row}}@media (min-width:768px){.md\:static{position:static}.md\:flex{display:flex}.md\:hidden{display:none}.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.md\:grid-cols-\[2fr_3fr\]{grid-template-columns:2fr 3fr}.md\:flex-row{flex-direction:row}.md\:gap-8{gap:2rem}.md\:border-0{border-width:0}.md\:p-0{padding:0}.md\:p-10{padding:2.5rem}.md\:pt-36{padding-top:9rem}.md\:text-5xl{font-size:3rem;line-height:1}}@media (min-width:1024px){.lg\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}</style>
+<style>
+  body { background:#FAF9F6; color:#1E293B; font-family:Inter,system-ui,sans-serif; }
+  h1,h2,h3 { font-family:Merriweather,Georgia,serif; }
+  main [id] { scroll-margin-top:5rem; }
+  :focus-visible { outline:3px solid #0E7490; outline-offset:3px; }
+
+  /* 3D kitap */
+  .sahne { perspective:1600px; }
+  .kitap { --kalinlik:46px; position:relative; width:min(290px,70vw); aspect-ratio:16/24; transform-style:preserve-3d;
+           transform:rotateY(-26deg) rotateX(3deg); transition:transform .7s ease; container-type:inline-size; }
+  .sahne:hover .kitap { transform:rotateY(-10deg) rotateX(1deg); }
+  .yuz { position:absolute; inset:0; border-radius:2px 6px 6px 2px; }
+  .on  { transform:translateZ(calc(var(--kalinlik)/2)); background:#1E293B; overflow:hidden;
+         box-shadow:inset 10px 0 14px -8px rgba(0,0,0,.6), inset 13px 0 0 -12px rgba(255,255,255,.25); }
+  .arka{ transform:translateZ(calc(var(--kalinlik)/-2)); background:#0f1628; box-shadow:30px 30px 50px rgba(30,41,59,.35); }
+  .sirt{ position:absolute; top:0; bottom:0; left:0; width:var(--kalinlik); transform-origin:left center;
+         transform:translateZ(calc(var(--kalinlik)/-2)) rotateY(-90deg); background:#121a30; }
+  .yaprak { position:absolute; top:3px; bottom:3px; right:0; width:calc(var(--kalinlik) - 4px);
+         transform-origin:right center; transform:translateZ(calc(var(--kalinlik)/-2 + 2px)) rotateY(90deg);
+         background:repeating-linear-gradient(90deg,#fdfcf8 0 2px,#d9d4c7 2px 3px); }
+  @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto!important} *{transition:none!important} }
+</style>
+</head>
+<body class="antialiased">
+
+<!-- 1. ÜST MENÜ -->
+<header class="fixed inset-x-0 top-0 z-40 border-b border-cizgi bg-kagit/95 backdrop-blur">
+  <nav class="mx-auto flex h-16 max-w-6xl items-center justify-between px-5" aria-label="Ana menü">
+    <a href="#ust" class="font-serif text-lg font-black">Mehmet Cincioğlu</a>
+    <button id="menuDugme" class="rounded p-2 md:hidden" aria-label="Menüyü aç" aria-expanded="false" aria-controls="menu">
+      <i data-lucide="menu"></i><span class="sr-only">Menü</span>
+    </button>
+    <ul id="menu" class="absolute inset-x-0 top-16 hidden flex-col border-b border-cizgi bg-kagit px-5 py-3 text-sm font-medium md:static md:flex md:flex-row md:gap-8 md:border-0 md:p-0">
+      <li><a class="block py-2 hover:text-kiremit" href="#kitabim">Kitabım</a></li>
+      <li><a class="block py-2 hover:text-kiremit" href="#kitap">Kitap Detayı</a></li>
+      <li><a class="block py-2 hover:text-kiremit" href="#dokumanlar">Eğitim Dokümanları</a></li>
+      <li><a class="block py-2 hover:text-kiremit" href="#hakkimda">Hakkımda</a></li>
+      <li><a class="block py-2 hover:text-kiremit" href="#iletisim">İletişim</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="ust">
+<!-- 2. KİTAP VİTRİNİ -->
+<section id="kitabim" class="mx-auto grid max-w-6xl items-center gap-12 px-5 pb-20 pt-28 md:grid-cols-[2fr_3fr] md:pt-36">
+  <div class="sahne flex flex-col items-center gap-10 py-4">
+    <div class="kitap">
+      <div class="yuz arka"></div>
+      <div class="sirt"></div>
+      <div class="yaprak"></div>
+      <div class="yuz on">
+        <picture><source srcset="assets/kapak.webp" type="image/webp"><img src="assets/kapak.jpg" width="800" height="1200" alt="Claude AI ve GitHub kitabının ön kapağı" fetchpriority="high" class="h-full w-full object-cover"></picture>
+        <div class="absolute inset-0" style="box-shadow:inset 10px 0 14px -8px rgba(0,0,0,.6),inset 13px 0 0 -12px rgba(255,255,255,.25)"></div>
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <p class="mb-5 inline-flex items-center gap-2 rounded-full border border-kiremit bg-amber-50 px-4 py-1.5 text-sm font-semibold"><i data-lucide="clock" class="h-4 w-4 text-kiremit"></i><span data-k="durum"></span></p>
+    <h1 class="text-4xl font-black leading-tight md:text-5xl" data-k="ad"></h1>
+    <p class="mt-3 text-lg text-slate-600" data-k="altBaslik"></p>
+    <p class="mt-6 font-serif text-2xl italic leading-relaxed" data-k="slogan"></p>
+    <p class="mt-5 max-w-xl leading-relaxed" data-k="arkaKapak"></p>
+    <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+      <a href="#bekleme" class="inline-flex items-center justify-center gap-2 rounded-md bg-kiremit px-6 py-3.5 font-semibold text-lacivert hover:bg-amber-500"><i data-lucide="bell" class="h-5 w-5"></i>Yayımlanınca Haber Ver</a>
+      <button id="ilkBolum" class="inline-flex items-center justify-center gap-2 rounded-md border-2 border-lacivert px-6 py-3 font-semibold hover:bg-lacivert hover:text-kagit"><i data-lucide="file-text" class="h-5 w-5"></i>İlk Sayfaları Oku</button>
+    </div>
+    <dl id="kunye" class="mt-10 grid grid-cols-3 border-t border-cizgi pt-5 text-sm"></dl>
+  </div>
+</section>
+
+<!-- 3. KİTAP SAYFASI -->
+<section id="kitap" class="border-y border-cizgi bg-white">
+  <div class="mx-auto max-w-6xl px-5 py-20">
+    <div class="mx-auto max-w-2xl">
+      <h2 class="text-3xl font-bold">Akademik özet</h2>
+      <p class="mt-5 font-serif leading-loose" data-k="ozet"></p>
+      <h3 class="mt-12 text-xl font-bold">Kapsam ve katkı alanı</h3>
+      <p class="mt-3 font-serif leading-loose" data-k="kapsam"></p>
+      <h3 class="mt-12 text-xl font-bold">Temel sorular</h3>
+      <ol id="sorular" class="mt-3 list-decimal space-y-2 pl-6 font-serif leading-loose"></ol>
+      <h3 class="mt-12 text-xl font-bold">Hedef okur</h3>
+      <ul id="kitle" class="mt-4 space-y-2"></ul>
+      <h3 id="icindekiler" class="mt-16 text-2xl font-bold">İçindekiler</h3>
+      <div id="toc" class="mt-5 border-y border-cizgi divide-y divide-cizgi"></div>
+      <p class="mt-3 text-sm text-slate-500">Başlıklar yayın öncesi taslağa göredir; baskıda değişebilir.</p>
+    </div>
+
+    <article id="onokuma" class="mx-auto mt-16 max-w-2xl rounded-lg border border-cizgi bg-kagit p-6 md:p-10">
+      <h3 class="text-2xl font-bold">Ön okuma</h3>
+      <p id="onNot" class="mt-2 text-sm text-slate-500"></p>
+      <div id="onMetin" class="mt-6 space-y-4 font-serif leading-loose"></div>
+    </article>
+
+    <div id="bekleme" class="mx-auto mt-16 max-w-2xl rounded-lg bg-lacivert p-6 text-kagit md:p-10">
+      <h3 class="text-2xl font-bold">Yayımlandığında haber verelim</h3>
+      <p class="mt-2 text-slate-300">ISBN ve bandrol süreci sürüyor. Kitap satışa çıktığında size e-posta gönderilecek.</p>
+      <form id="liste" class="mt-6 space-y-4">
+        <input type="hidden" name="_subject" value="Kitap bekleme listesi"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
+        <label class="block text-sm font-semibold">Ad Soyad<input name="ad" required autocomplete="name" class="mt-1 w-full rounded-md border border-slate-500 bg-kagit px-3 py-3 text-base font-normal text-lacivert"></label>
+        <label class="block text-sm font-semibold">E-posta<input name="eposta" type="email" required autocomplete="email" class="mt-1 w-full rounded-md border border-slate-500 bg-kagit px-3 py-3 text-base font-normal text-lacivert"></label>
+        <button class="w-full rounded-md bg-kiremit px-6 py-3.5 font-semibold text-lacivert hover:bg-amber-500">Listeye katıl</button>
+        <p class="text-xs text-slate-300">Bilgileriniz yalnızca bu kitabın yayın duyurusu için kullanılır. Listeden çıkmak için iletişim formundan yazabilirsiniz. <button type="button" data-kvkk class="underline">Aydınlatma metni</button></p>
+        <p id="listeDurum" class="text-sm font-medium" role="status"></p>
+      </form>
+    </div>
+
+    <div class="mx-auto mt-16 max-w-2xl">
+      <h3 class="text-2xl font-bold">Künye ve atıf <span class="text-base font-normal text-slate-500">(taslak)</span></h3>
+      <dl id="kunyeTam" class="mt-5 divide-y divide-cizgi border-y border-cizgi text-sm"></dl>
+      <p class="mt-5 text-sm font-semibold">Önerilen atıf (APA biçimine göre taslak)</p>
+      <p id="atif" class="mt-2 rounded border border-cizgi bg-kagit p-4 font-serif leading-relaxed"></p>
+      <button id="atifKopya" class="mt-3 inline-flex items-center gap-2 text-sm font-semibold underline"><i data-lucide="copy" class="h-4 w-4"></i>Atfı kopyala</button>
+      <p class="mt-2 text-sm text-slate-500">Kitap yayımlanmadan bu künyeyle kaynak göstermeyin.</p>
+      <h3 class="mt-12 text-xl font-bold">Yazarın notu</h3>
+      <p class="mt-3 border-l-4 border-kiremit pl-5 font-serif italic leading-loose" data-k="yazarNotu"></p>
+    </div>
+
+    <h3 id="yorumBaslik" class="mt-16 text-2xl font-bold">Okur ve basın yorumları</h3>
+    <p id="yorumNot" class="mt-2 text-slate-600"></p>
+    <div id="yorumlar" class="mt-6 grid gap-5 md:grid-cols-3"></div>
+
+    <div class="mt-12 text-center"><button id="medyaKiti" class="inline-flex items-center gap-2 font-semibold underline"><i data-lucide="newspaper" class="h-5 w-5"></i>Medya kitini indir</button></div>
+  </div>
+</section>
+
+<!-- 4. DOKÜMAN KÜTÜPHANESİ -->
+<section id="dokumanlar" class="mx-auto max-w-6xl px-5 py-20">
+  <h2 class="text-3xl font-bold">Eğitim dokümanları kütüphanesi</h2>
+  <p class="mt-3 max-w-2xl text-slate-600">Ücretsiz. Üyelik istemez. Bir konu seçin ve okuyun; indirme dosyaları hazırlanıyor.</p>
+  <div id="filtreler" class="mt-8 flex flex-wrap gap-2" role="group" aria-label="Doküman kategorisi"></div>
+  <p id="sayac" class="mt-4 text-sm text-slate-500" aria-live="polite"></p>
+  <ul id="kartlar" class="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></ul>
+</section>
+
+<!-- 5. YAZAR & İLETİŞİM -->
+<section id="hakkimda" class="border-t border-cizgi bg-white">
+  <div class="mx-auto grid max-w-6xl gap-14 px-5 py-20 md:grid-cols-2">
+    <div>
+      <h2 class="text-3xl font-bold">Hakkımda</h2>
+      <p class="mt-2 font-medium text-camgobegi">Yazar ve yapay zekâ içerik üreticisi</p>
+      <p class="mt-5 font-serif leading-loose">Ben Mehmet Cincioğlu. Yapay zekâ araçlarını öğreniyor, öğrendiklerimi sade bir dille paylaşıyorum. Claude ve GitHub üzerine yazdığım bu rehberi, ilk adımı atmak isteyenlerin elinin altında olsun diye hazırlıyorum.</p>
+      <h3 class="mt-10 text-xl font-bold">Sık sorulanlar</h3>
+      <div class="mt-4 divide-y divide-cizgi border-y border-cizgi">
+        <details class="py-3"><summary class="cursor-pointer font-semibold">Kod bilmem gerekiyor mu?</summary><p class="mt-2 text-slate-600">Hayır. Kitap yeni başlayanları da hedefliyor; temel bilgisayar kullanımı yeterli.</p></details>
+        <details class="py-3"><summary class="cursor-pointer font-semibold">Dokümanlar ücretli mi?</summary><p class="mt-2 text-slate-600">Hayır, bu sayfadaki dokümanlar ücretsizdir.</p></details>
+        <details class="py-3"><summary class="cursor-pointer font-semibold">Kitap ne zaman çıkacak?</summary><p class="mt-2 text-slate-600">Baskı hazırlığı sürüyor. Tarih netleşince bu sayfada duyurulacak.</p></details>
+      </div>
+    </div>
+
+    <div id="iletisim">
+      <h2 class="text-3xl font-bold">İletişim</h2>
+      <form id="form" class="mt-6 space-y-4">
+        <input type="hidden" name="_subject" value="Web sitesinden mesaj"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
+        <label class="block text-sm font-semibold">Adınız soyadınız<input name="ad" required autocomplete="name" class="mt-1 w-full rounded-md border border-slate-300 bg-kagit px-3 py-3 text-base font-normal"></label>
+        <label class="block text-sm font-semibold">E-posta<input name="eposta" type="email" required autocomplete="email" class="mt-1 w-full rounded-md border border-slate-300 bg-kagit px-3 py-3 text-base font-normal"></label>
+        <label class="block text-sm font-semibold">Mesajınız<textarea name="mesaj" rows="4" required class="mt-1 w-full rounded-md border border-slate-300 bg-kagit px-3 py-3 text-base font-normal"></textarea></label>
+        <button class="w-full rounded-md bg-kiremit px-6 py-3.5 font-semibold text-lacivert hover:bg-amber-500">Mesajı gönder</button>
+        <p class="text-xs text-slate-500"><button type="button" data-kvkk class="underline">Kişisel veriler hakkında aydınlatma metni</button></p>
+        <p id="formDurum" class="text-sm font-medium" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="bg-lacivert px-5 py-10 text-center text-sm text-slate-300">
+  <p>© <span id="yil"></span> Mehmet Cincioğlu</p>
+  <p class="mt-2">Bu site ve kitap bağımsızdır; Anthropic veya GitHub ile resmî bir bağı yoktur.</p>
+</footer>
+
+<dialog id="pencere" class="w-[92vw] max-w-lg rounded-lg bg-kagit p-6 text-lacivert backdrop:bg-slate-900/60">
+  <h3 id="pBaslik" class="text-xl font-bold"></h3>
+  <div id="pMetin" class="mt-4 whitespace-pre-line font-serif leading-loose"></div>
+  <form method="dialog" class="mt-6 text-right"><button class="rounded-md border-2 border-lacivert px-4 py-2 font-semibold">Kapat</button></form>
+</dialog>
+
+<script src="https://unpkg.com/lucide@0.462.0/dist/umd/lucide.min.js" integrity="sha384-8nT3SpButyvenpAdKYPJzXdSz3zidMGduMoaMvwjKnAWVv238n6P1mhveiJJQWrV" crossorigin="anonymous"></script>
+<script>
+/* ================= KİTAP İÇERİĞİ: yalnızca burayı düzenleyin ================= */
+const AYARLAR = {
+  listeAdresi: 'https://formspree.io/f/xqpbwyag',   // Formspree bekleme listesi adresi: https://formspree.io/f/XXXXXXXX
+  mesajAdresi: 'https://formspree.io/f/xrpkrylb'    // Formspree iletişim adresi: https://formspree.io/f/YYYYYYYY
+};
+const KITAP = {
+  ad: 'Claude AI ve GitHub',
+  altBaslik: 'Sıfırdan ileri seviyeye başucu rehberi',
+  slogan: 'Aklınızdaki fikri, yayındaki bir projeye dönüştürün.',
+  arkaKapak: 'Yapay zekâ ile çalışmak, ne istediğinizi iyi anlatmakla başlar. Bu rehber, Claude ile üretmeyi ve GitHub ile ürettiğinizi korumayı proje odaklı bir anlatımla bir araya getiriyor.',
+  kunye: [['Sayfa','320'], ['İçerik','13 bölüm'], ['Boyut','16×24 cm']],
+  durum: 'Yakında yayımlanıyor',
+  ozet: 'Bu rehber, büyük dil modeli tabanlı bir asistan (Claude) ile sürüm denetimi ve iş birliği platformunu (GitHub) tek bir çalışma akışında ele alır. Dil modellerinin işleyişinden başlayarak istek yazımı, Git iş akışları, hata ayıklama, dokümantasyon ve otomasyona ilerler; üç uygulama projesiyle tamamlanır. On üç bölümlük yapı, temel kavramları uygulamayla birlikte ele alır.',
+  kapsam: 'Kitap, yapay zekâ destekli yazılım geliştirme ve dijital okuryazarlık alanlarında uygulamaya dönük bir başvuru kaynağı olmayı amaçlar. Hakemli bir araştırma eseri değil, uygulamalı bir rehberdir.',
+  sorular: [
+    'Dil modelinin işleyişini bilmek, istek yazma biçimini nasıl değiştirir?',
+    'Yapay zekâ ile üretilen kod hangi yöntemlerle denetlenir ve kayıt altında tutulur?',
+    'Ajan tabanlı araçlar ve otomasyon kullanılırken yetki ve güvenlik sınırları nasıl çizilir?'
+  ],
+  kitle: ['Lisans ve lisansüstü öğrenciler', 'Yazılım araçlarını çalışmasında kullanan akademisyen ve araştırmacılar', 'Yazılıma yeni başlayanlar', 'Teknik bilgisi olan uygulayıcılar'],
+  icindekiler: [
+    ['Temeller', ['1. LLM Mekaniği', '2. Claude Ekosistemi', '3. Odak Asistanı']],
+    ['Çalışma yöntemleri', ['4. Git İş Akışları', '5. İleri Prompt', '6. Hata Ayıklama', '7. Dokümantasyon', '8. Repomix']],
+    ['Ajanlar ve otomasyon', ['9. Claude Code ve MCP', '10. GitHub Actions']],
+    ['Uygulama projeleri', ['11. Portfolyo ve Blog', '12. Veri Analiz Aracı', '13. Kanban Uygulaması']],
+    ['Ekler', ['Ek A: 50 Git Komutu', 'Ek B: 50+ XML Şablonu', 'Ek C: Teknik Altyapı ve QR/URL Dizini']]
+  ],
+  kunyeTam: [['Yazar','Mehmet Cincioğlu'], ['Eser adı','Claude AI ve GitHub'], ['Alt başlık','Sıfırdan ileri seviyeye başucu rehberi'], ['Yayın durumu','Baskı öncesi (2026)'], ['ISBN','Süreç devam ediyor'], ['Sayfa / boyut','320 sayfa (20 forma), 16×24 cm']],
+  atif: 'Cincioğlu, M. (yayıma hazırlanıyor). Claude AI ve GitHub: Sıfırdan ileri seviyeye başucu rehberi.',
+  yazarNotu: 'Bu kitap, yeni başlayan birinin elinin altında bulunacak bir kaynak ihtiyacından doğdu. Araçlar hızlı değiştiği için komut ve özellik adlarını baskıdan önce güncel belgelerle yeniden karşılaştıracağım.',
+  onOkuma: {
+    not: 'Ön sözden: “Kod Yazmaktan Fikir Yönetmeye”',
+    pdf: '',   // Örn: 'ilk-sayfalar.pdf'
+    paragraflar: [
+      'Yazılım geliştirme dünyası, kod yazmanın ötesine geçerek fikirleri hayata geçirme sanatına dönüşüyor. Claude AI ve GitHub gibi yapay zeka destekli araçların hayatımıza girmesiyle, geliştiricilerin rolü yalnızca satırlar dolusu kod üretmek değil, karmaşık sistemleri tasarlamak ve vizyonu yönetmek haline geldi.'
+    ]
+  },
+  yorumlar: [    // yalnızca izinli, gerçek yorumlar: { metin:'...', kisi:'Ad Soyad', unvan:'...' }
+  ],
+};
+/* dosya: gerçek PDF/sunum yolunu yazın; boşsa aşağıdaki metin gösterilir ve .txt iner */
+const DOKUMANLAR = [
+  { kat:'rehber', ad:'claude-ile-ilk-adim', baslik:'Claude ile İlk Adım', aciklama:'İyi bir isteğin dört parçası.', dosya:'',
+    metin:'1. Amaç: Ne elde etmek istiyorsunuz?\n2. Bağlam: Kimin için, hangi durumda?\n3. Sınırlar: Uzunluk, dil, kaçınılacaklar.\n4. Biçim: Liste mi, tablo mu, düz metin mi?\n\nÖrnek: "Yeni başlayanlar için GitHub deposunu 5 maddede, sade Türkçeyle anlat."' },
+  { kat:'rehber', ad:'github-sozlugu', baslik:'GitHub Mini Sözlüğü', aciklama:'Sık geçen terimlerin Türkçe karşılıkları.', dosya:'',
+    metin:'Depo (repository): Projenin dosyaları ve geçmişi.\nCommit: Açıklamalı bir kayıt noktası.\nDal (branch): Ana sürümü bozmadan çalışma alanı.\nPull request: Değişikliğin incelenip birleştirilmesi isteği.\nFork: Bir deponun kendi hesabınızdaki kopyası.' },
+  { kat:'sunum', ad:'yapay-zekaya-giris', baslik:'Yapay Zekâya Giriş', aciklama:'45 dakikalık tanıtım sunumunun akışı.', dosya:'',
+    metin:'1. Yapay zekâ asistanı nedir?\n2. Neleri iyi yapar, nerede yanılır?\n3. Canlı deneme: bir e-posta taslağı\n4. Bilgiyi doğrulama alışkanlığı\n5. Gizlilik: neyi paylaşmamalı?\n6. Soru ve cevap' },
+  { kat:'sunum', ad:'kodsuz-web-sayfasi', baslik:'Kod Bilmeden Web Sayfası', aciklama:'Fikirden yayına atölye akışı.', dosya:'',
+    metin:'1. Sayfanın tek amacını yazın.\n2. Claude\'dan tek dosyalık HTML isteyin.\n3. Dosyayı index.html adıyla kaydedin.\n4. GitHub deposuna yükleyin.\n5. Settings > Pages bölümünden yayını açın.\n6. Telefonda kontrol edin.' },
+  { kat:'kagit', ad:'istek-calisma-kagidi', baslik:'İstek Yazma Çalışma Kâğıdı', aciklama:'Kendi isteğinizi adım adım kurun.', dosya:'',
+    metin:'Amacım: ..............................\nOkuyacak kişi: .......................\nVermem gereken bilgi: ................\nİstemediğim şey: .....................\nSonucun biçimi: ......................\n\nİlk yanıttan sonra neyi değiştirdim?\n......................................' },
+  { kat:'kagit', ad:'ilk-depo-kontrol-listesi', baslik:'İlk Depo Kontrol Listesi', aciklama:'Yayınlamadan önce gözden geçirin.', dosya:'',
+    metin:'[ ] Depoya anlaşılır bir ad verdim.\n[ ] README dosyası ekledim.\n[ ] Şifre veya anahtar yüklemedim.\n[ ] Kişisel veri içeren dosya yok.\n[ ] Commit mesajlarım değişikliği anlatıyor.\n[ ] Yayın bağlantısını telefonda denedim.' }
+];
+const KATEGORILER = { tumu:'Tümü', rehber:'Rehberler', sunum:'Sunumlar', kagit:'Çalışma Kâğıtları' };
+const ROZET = { rehber:['Rehber','file-text'], sunum:['Sunum','presentation'], kagit:['Çalışma kâğıdı','clipboard-list'] };
+
+const $ = id => document.getElementById(id);
+const ikonlar = () => window.lucide && lucide.createIcons();
+function goster(baslik, metin) { $('pBaslik').textContent = baslik; $('pMetin').textContent = metin; $('pencere').showModal(); }
+function indir(adi, metin) {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob(['\ufeff' + metin], { type:'text/plain;charset=utf-8' }));
+  a.download = adi; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+/* Doküman filtreleme */
+let secili = 'tumu';
+function ciz() {
+  const liste = DOKUMANLAR.filter(d => secili === 'tumu' || d.kat === secili);
+  $('filtreler').querySelectorAll('button').forEach(b => {
+    const aktif = b.dataset.kat === secili;
+    b.setAttribute('aria-pressed', aktif);
+    b.className = 'rounded-full border px-4 py-2 text-sm font-semibold ' + (aktif ? 'border-lacivert bg-lacivert text-kagit' : 'border-slate-300 bg-white hover:border-lacivert');
+  });
+  $('sayac').textContent = liste.length + ' doküman';
+  $('kartlar').innerHTML = liste.map(d => {
+    const boyut = d.dosya ? 'Dosya' : 'Hazırlanıyor';
+    return `<li class="flex flex-col rounded-lg border border-cizgi bg-white p-6">
+      <div class="flex items-center justify-between gap-2"><i data-lucide="${ROZET[d.kat][1]}" class="h-6 w-6 text-camgobegi"></i>
+      <span class="rounded bg-amber-100 px-2 py-1 text-xs font-semibold text-amber-900">${ROZET[d.kat][0]}, ${boyut}</span></div>
+      <h3 class="mt-4 text-lg font-bold leading-snug">${d.baslik}</h3>
+      <p class="mt-2 flex-1 text-slate-600">${d.aciklama}</p>
+      <div class="mt-5 flex gap-2">
+        <button data-gor="${d.ad}" class="flex-1 rounded-md border-2 border-lacivert px-3 py-2 text-sm font-semibold hover:bg-lacivert hover:text-kagit">Görüntüle</button>
+        <button data-indir="${d.ad}" ${d.dosya ? '' : 'disabled'} class="disabled:cursor-not-allowed disabled:opacity-50 flex-1 rounded-md bg-kiremit px-3 py-2 text-sm font-semibold text-lacivert hover:bg-amber-500">İndir</button>
+      </div></li>`;
+  }).join('');
+  ikonlar();
+}
+$('filtreler').innerHTML = Object.entries(KATEGORILER).map(([k,v]) => `<button type="button" data-kat="${k}">${v}</button>`).join('');
+$('filtreler').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { secili = b.dataset.kat; ciz(); } });
+$('kartlar').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const d = DOKUMANLAR.find(x => x.ad === (b.dataset.gor || b.dataset.indir));
+  if (d.dosya) { window.open(d.dosya, '_blank', 'noopener'); return; }
+  b.dataset.gor ? goster(d.baslik, d.metin) : indir(d.ad + '.txt', d.baslik + '\n\n' + d.metin);
+});
+
+/* Kitap bölümünü içerikten oluştur */
+const temiz = t => String(t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+document.querySelectorAll('[data-k]').forEach(e => e.textContent = KITAP[e.dataset.k]);
+$('kunye').innerHTML = KITAP.kunye.map(([a,b]) => `<div><dt class="text-slate-500">${temiz(a)}</dt><dd class="font-serif text-xl font-bold">${temiz(b)}</dd></div>`).join('');
+$('sorular').innerHTML = KITAP.sorular.map(x => `<li>${temiz(x)}</li>`).join('');
+$('toc').innerHTML = KITAP.icindekiler.map(([ad, bolumler], i) => `<details class="py-4" ${i ? '' : 'open'}><summary class="cursor-pointer font-serif font-bold">${temiz(ad)}</summary><ul class="mt-3 space-y-2 pl-4">${bolumler.map(b => `<li>${temiz(b)}</li>`).join('')}</ul></details>`).join('');
+$('kunyeTam').innerHTML = KITAP.kunyeTam.map(([a,b]) => `<div class="grid grid-cols-[8rem_1fr] gap-3 py-2.5"><dt class="text-slate-500">${temiz(a)}</dt><dd>${temiz(b)}</dd></div>`).join('');
+$('atif').textContent = KITAP.atif;
+$('atifKopya').onclick = () => navigator.clipboard.writeText(KITAP.atif).then(() => goster('Kopyalandı','Taslak atıf panoya kopyalandı.'), () => goster('Taslak atıf', KITAP.atif));
+$('kitle').innerHTML = KITAP.kitle.map(x => `<li class="flex gap-3"><i data-lucide="check" class="mt-1 h-5 w-5 shrink-0 text-camgobegi"></i>${temiz(x)}</li>`).join('');
+$('onNot').textContent = KITAP.onOkuma.not;
+$('onMetin').innerHTML = KITAP.onOkuma.paragraflar.map(p => `<p>${temiz(p)}</p>`).join('')
+  + (KITAP.onOkuma.pdf ? `<a class="font-sans font-semibold underline" href="${temiz(KITAP.onOkuma.pdf)}" target="_blank" rel="noopener">Devamını PDF olarak oku</a>` : '');
+$('ilkBolum').onclick = () => $('onokuma').scrollIntoView();
+/* Formlar: Formspree adresine gönderir */
+function formBagla(formId, durumId, adres, basari) {
+  const form = $(formId), d = $(durumId), dugme = form.querySelector('button:not([type])');
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    if (!adres) { d.textContent = 'Bu form henüz açılmadı. Bilgileriniz gönderilmedi.'; return; }
+    dugme.disabled = true; d.textContent = 'Gönderiliyor...';
+    try {
+      const r = await fetch(adres, { method:'POST', headers:{ Accept:'application/json' }, body:new FormData(form) });
+      if (!r.ok) throw new Error();
+      form.reset(); d.textContent = basari;
+    } catch { d.textContent = 'Gönderilemedi. Lütfen daha sonra yeniden deneyin.'; }
+    dugme.disabled = false;
+  });
+}
+formBagla('liste', 'listeDurum', AYARLAR.listeAdresi, 'Listeye eklendiniz.');
+formBagla('form', 'formDurum', AYARLAR.mesajAdresi, 'Mesajınız iletildi.');
+const KVKK = `TASLAK: yayından önce bir hukukçuya inceletin.
+
+Veri sorumlusu: Mehmet Cincioğlu.
+İşlenen veriler: ad soyad, e-posta adresi ve iletişim formuna yazdığınız mesaj.
+Amaç: kitabın yayın duyurusunu göndermek ve mesajınızı yanıtlamak.
+Toplama yöntemi ve hukuki sebep: bu sitedeki formlar; açık rızanız ve talebinizin yanıtlanması.
+Aktarım: form verileri, yurt dışında (ABD) bulunan Formspree hizmeti üzerinden iletilir.
+Saklama: duyuru yapılıncaya veya silinmesini isteyinceye kadar.
+Haklarınız: 6698 sayılı Kanun'un 11. maddesindeki haklarınız için iletişim formundan yazabilirsiniz.`;
+document.querySelectorAll('[data-kvkk]').forEach(b => b.onclick = () => goster('Aydınlatma metni', KVKK));
+if (!KITAP.yorumlar.length) ['yorumBaslik','yorumNot','yorumlar'].forEach(i => $(i).remove());
+else $('yorumlar').innerHTML = KITAP.yorumlar.map(y => `<figure class="rounded-lg border border-cizgi bg-kagit p-6"><blockquote class="font-serif italic leading-loose">${temiz(y.metin)}</blockquote><figcaption class="mt-4 text-sm font-semibold">${temiz(y.kisi)}, ${temiz(y.unvan)}</figcaption></figure>`).join('');
+$('medyaKiti').onclick = () => indir('medya-kiti.txt', ['BASIN BÜLTENİ (TASLAK)', '', KITAP.ad + ': ' + KITAP.altBaslik, 'Yazar: Mehmet Cincioğlu', '', KITAP.arkaKapak, '', ...KITAP.kunye.map(k => k.join(': '))].join('\n'));
+
+/* Mobil menü */
+const menuAc = a => {
+  $('menu').classList.toggle('hidden', !a); $('menu').classList.toggle('flex', a);
+  $('menuDugme').setAttribute('aria-expanded', String(a));
+  $('menuDugme').setAttribute('aria-label', a ? 'Menüyü kapat' : 'Menüyü aç');
+};
+$('menuDugme').onclick = () => menuAc($('menuDugme').getAttribute('aria-expanded') !== 'true');
+$('menu').addEventListener('click', e => e.target.closest('a') && menuAc(false));
+addEventListener('keydown', e => { if (e.key === 'Escape') menuAc(false); });
+addEventListener('load', ikonlar);
+
+$('yil').textContent = new Date().getFullYear();
+ciz();
+</script>
+</body>
+</html>
