@@ -62,6 +62,8 @@
   .hakkimda-ust .karakter{order:0;margin-top:1.25rem}
   .karakter-kart{flex-basis:300px}
 }
+.karakter-bekleme{max-width:210px;margin:-1rem auto .5rem}
+.karakter-bekleme img{-webkit-mask-image:linear-gradient(to right,transparent,#000 28%,#000 72%,transparent),linear-gradient(to bottom,transparent,#000 22%,#000 82%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 28%,#000 72%,transparent),linear-gradient(to bottom,transparent,#000 22%,#000 82%,transparent);mask-composite:intersect}
 </style>
 </head>
 <body class="antialiased">
@@ -136,6 +138,9 @@
     </article>
 
     <div id="bekleme" class="mx-auto mt-16 max-w-2xl rounded-lg bg-lacivert p-6 text-kagit md:p-10">
+      <figure class="karakter karakter-bekleme">
+        <img src="assets/IMG_3235.jpeg" width="640" height="853" loading="lazy" decoding="async" alt="Telefonuna bakan 3D karakter" onerror="this.parentElement.hidden=true">
+      </figure>
       <h3 class="text-2xl font-bold">Yayımlandığında haber verelim</h3>
       <p class="mt-2 text-slate-300">ISBN ve bandrol süreci sürüyor. Kitap satışa çıktığında size e-posta gönderilecek.</p>
       <form id="liste" class="mt-6 space-y-4">
