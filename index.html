@@ -11,8 +11,15 @@
 <meta property="og:description" content="Sıfırdan ileri seviyeye başucu rehberi. Yakında yayımlanıyor.">
 <link rel="canonical" href="https://mehmetcincioglu.github.io/">
 <meta property="og:url" content="https://mehmetcincioglu.github.io/">
-<meta property="og:image" content="https://mehmetcincioglu.github.io/assets/IMG_3218.jpeg">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://mehmetcincioglu.github.io/assets/IMG_3217.jpeg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:alt" content="Claude AI ve GitHub kitabının ön kapağı">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Claude AI ve GitHub | Mehmet Cincioğlu">
+<meta name="twitter:description" content="Sıfırdan ileri seviyeye başucu rehberi. Yakında yayımlanıyor.">
+<meta name="twitter:image" content="https://mehmetcincioglu.github.io/assets/IMG_3217.jpeg">
+<meta name="twitter:image:alt" content="Claude AI ve GitHub kitabının ön kapağı">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "name": "Claude AI ve GitHub", "alternativeHeadline": "Sıfırdan ileri seviyeye başucu rehberi", "author": {"@type": "Person", "name": "Mehmet Cincioğlu"}, "inLanguage": "tr", "numberOfPages": 320, "creativeWorkStatus": "Yayıma hazırlanıyor", "keywords": "Claude AI, GitHub, Git iş akışları, büyük dil modelleri, yazılım otomasyonu"}</script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Merriweather:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
@@ -64,6 +71,21 @@
 }
 .karakter-bekleme{max-width:210px;margin:-1rem auto .5rem}
 .karakter-bekleme img{-webkit-mask-image:linear-gradient(to right,transparent,#000 28%,#000 72%,transparent),linear-gradient(to bottom,transparent,#000 22%,#000 82%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 28%,#000 72%,transparent),linear-gradient(to bottom,transparent,#000 22%,#000 82%,transparent);mask-composite:intersect}
+/* Ön okuma penceresi */
+html:has(#onsozPencere[open]){overflow:hidden}
+#onsozPencere{width:min(92vw,640px);max-height:88vh;max-height:88dvh;padding:0;border:0;border-radius:14px;background:#FDFBF6;color:#1E293B;overflow:auto;overscroll-behavior:contain;box-shadow:0 30px 70px -20px rgba(15,23,42,.6)}
+#onsozPencere::backdrop{background:rgba(15,23,42,.6)}
+.onsoz-ust{position:sticky;top:0;display:flex;justify-content:flex-end;padding:.6rem .6rem 0;background:#FDFBF6}
+.onsoz-kapat{display:inline-flex;align-items:center;gap:.35rem;padding:.55rem .8rem;border-radius:8px;border:1px solid #E2DCCF;font-size:.875rem;font-weight:600}
+.onsoz-kapat:hover{background:#F1ECE1}
+.onsoz-govde{padding:.5rem 1.5rem 1.75rem;font-family:Merriweather,Georgia,serif}
+.onsoz-govde h2{font-size:1.5rem;line-height:1.35;font-weight:700;margin:0 0 1.25rem}
+.onsoz-govde p.metin{font-size:1.0625rem;line-height:1.95;hyphens:auto}
+.onsoz-alt{margin-top:1.75rem;padding-top:1.5rem;border-top:1px solid #E2DCCF;text-align:center;font-family:Inter,system-ui,sans-serif}
+.onsoz-eylem{display:block;width:100%;margin-top:.25rem;padding:.9rem 1rem;border-radius:8px;background:#D97706;color:#1E293B;font-weight:600;line-height:1.4}
+.onsoz-eylem:hover{background:#f59e0b}
+@media (min-width:640px){.onsoz-govde{padding:.5rem 3rem 2.25rem}}
+#bekleme{scroll-margin-top:6rem}
 </style>
 </head>
 <body class="antialiased">
@@ -229,6 +251,18 @@
   <p class="mt-2">Bu site ve kitap bağımsızdır; Anthropic veya GitHub ile resmî bir bağı yoktur.</p>
 </footer>
 
+<dialog id="onsozPencere" aria-labelledby="onsozBaslik">
+  <div class="onsoz-ust"><button type="button" class="onsoz-kapat" data-onsoz-kapat>Kapat <span aria-hidden="true">✕</span></button></div>
+  <div class="onsoz-govde">
+    <h2 id="onsozBaslik" tabindex="-1" autofocus>Önsöz: Kod Bilmeden Üretme Çağı</h2>
+    <p class="metin">Bir fikriniz var. Belki bir web sitesi kurmak, belki kitabınızı veya ürününüzü dünyaya tanıtmak, belki de işinizi kolaylaştıracak dijital bir araç geliştirmek istiyorsunuz. Yıllarca bunun önünde tek bir büyük engel vardı: karmaşık yazılım dilleri ve teknik terimler. Artık oyunun kuralları değişti. Yapay zekâya ne istediğinizi doğru anlatmayı öğrendiğinizde, Claude sizin için en temiz kodları yazan bir yazılım mimarına; GitHub ise bu projeleri tek kuruş ödemeden tüm dünyaya açtığınız dijital vitrininize dönüşüyor. Bu kitapta karmaşık teorilerle boğulmayacaksınız. Adım adım, ekran görüntüleri ve gerçek hayattan uygulanabilir istemlerle (prompt) ilk projenizi sıfırdan yayına almayı öğreneceksiniz.</p>
+    <div class="onsoz-alt">
+      <button type="button" id="onsozHaber" class="onsoz-eylem">Kitabın tamamı çıktığında ilk siz haberdar olun</button>
+      <p class="mt-4 text-sm"><a class="font-semibold underline" href="ornek-sayfalar.html">Örnek sayfaları da okuyun</a></p>
+    </div>
+  </div>
+</dialog>
+
 <dialog id="pencere" class="w-[92vw] max-w-lg rounded-lg bg-kagit p-6 text-lacivert backdrop:bg-slate-900/60">
   <h3 id="pBaslik" class="text-xl font-bold"></h3>
   <div id="pMetin" class="mt-4 whitespace-pre-line font-serif leading-loose"></div>
@@ -351,7 +385,19 @@ $('kitle').innerHTML = KITAP.kitle.map(x => `<li class="flex gap-3"><i data-luci
 $('onNot').textContent = KITAP.onOkuma.not;
 $('onMetin').innerHTML = KITAP.onOkuma.paragraflar.map(p => `<p>${temiz(p)}</p>`).join('')
   + (KITAP.onOkuma.pdf ? `<a class="font-sans font-semibold underline" href="${temiz(KITAP.onOkuma.pdf)}" target="_blank" rel="noopener">Örnek sayfaları oku</a>` : '');
-$('ilkBolum').onclick = () => $('onokuma').scrollIntoView();
+const onsoz = $('onsozPencere');
+$('ilkBolum').setAttribute('aria-haspopup','dialog');
+$('ilkBolum').onclick = () => { onsoz.showModal(); onsoz.scrollTop = 0; };
+onsoz.querySelector('[data-onsoz-kapat]').onclick = () => onsoz.close();
+onsoz.addEventListener('click', e => { if (e.target === onsoz) onsoz.close(); });
+$('onsozHaber').onclick = () => {
+  onsoz.close();
+  const yumusak = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  requestAnimationFrame(() => {
+    document.querySelector('#liste input[name="ad"], #liste input:not([type="hidden"]):not(.hidden)')?.focus({ preventScroll: true });
+    $('bekleme').scrollIntoView({ behavior: yumusak ? 'smooth' : 'auto', block: 'start' });
+  });
+};
 /* Formlar: Formspree adresine gönderir */
 function formBagla(formId, durumId, adres, basari) {
   const form = $(formId), d = $(durumId), dugme = form.querySelector('button:not([type])');
