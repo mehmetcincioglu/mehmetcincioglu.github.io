@@ -228,7 +228,7 @@ const KITAP = {
   yazarNotu: 'Bu kitap, yeni başlayan birinin elinin altında bulunacak bir kaynak ihtiyacından doğdu. Araçlar hızlı değiştiği için komut ve özellik adlarını baskıdan önce güncel belgelerle yeniden karşılaştıracağım.',
   onOkuma: {
     not: 'Ön sözden: “Kod Yazmaktan Fikir Yönetmeye”',
-    pdf: '',   // Örn: 'ilk-sayfalar.pdf'
+    pdf: 'ornek-sayfalar.html',
     paragraflar: [
       'Yazılım geliştirme dünyası, kod yazmanın ötesine geçerek fikirleri hayata geçirme sanatına dönüşüyor. Claude AI ve GitHub gibi yapay zeka destekli araçların hayatımıza girmesiyle, geliştiricilerin rolü yalnızca satırlar dolusu kod üretmek değil, karmaşık sistemleri tasarlamak ve vizyonu yönetmek haline geldi.'
     ]
@@ -309,7 +309,7 @@ $('atifKopya').onclick = () => navigator.clipboard.writeText(KITAP.atif).then(()
 $('kitle').innerHTML = KITAP.kitle.map(x => `<li class="flex gap-3"><i data-lucide="check" class="mt-1 h-5 w-5 shrink-0 text-camgobegi"></i>${temiz(x)}</li>`).join('');
 $('onNot').textContent = KITAP.onOkuma.not;
 $('onMetin').innerHTML = KITAP.onOkuma.paragraflar.map(p => `<p>${temiz(p)}</p>`).join('')
-  + (KITAP.onOkuma.pdf ? `<a class="font-sans font-semibold underline" href="${temiz(KITAP.onOkuma.pdf)}" target="_blank" rel="noopener">Devamını PDF olarak oku</a>` : '');
+  + (KITAP.onOkuma.pdf ? `<a class="font-sans font-semibold underline" href="${temiz(KITAP.onOkuma.pdf)}" target="_blank" rel="noopener">Örnek sayfaları oku</a>` : '');
 $('ilkBolum').onclick = () => $('onokuma').scrollIntoView();
 /* Formlar: Formspree adresine gönderir */
 function formBagla(formId, durumId, adres, basari) {
