@@ -86,6 +86,18 @@ html:has(#onsozPencere[open]){overflow:hidden}
 .onsoz-eylem:hover{background:#f59e0b}
 @media (min-width:640px){.onsoz-govde{padding:.5rem 3rem 2.25rem}}
 #bekleme{scroll-margin-top:6rem}
+/* Hazır istem kartları */
+.istemler{margin-top:2.5rem}
+.istem-izgara{display:grid;gap:1.25rem;margin-top:1.25rem}
+@media (min-width:1024px){.istem-izgara{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.istem{display:flex;flex-direction:column;min-width:0;padding:1.25rem;background:#fff;border:1px solid #E7E2D8;border-radius:8px}
+.istem-ust{display:flex;align-items:flex-start;justify-content:space-between;gap:.75rem}
+.istem h4{font-family:Merriweather,Georgia,serif;font-size:1.0625rem;font-weight:700;line-height:1.45}
+.istem-kopya{flex:none;min-width:7.25rem;padding:.5rem .75rem;border:2px solid #1E293B;border-radius:6px;font-size:.8125rem;font-weight:600}
+.istem-kopya:hover{background:#1E293B;color:#FAF9F6}
+.istem-kopya.tamam{background:#D97706;border-color:#D97706;color:#1E293B}
+.istem-not{margin-top:.5rem;font-size:.875rem;color:#64748b}
+.istem pre{margin-top:.75rem;max-height:13rem;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;padding:.875rem;background:#FAF9F6;border:1px solid #E7E2D8;border-radius:6px;font-family:Inter,system-ui,sans-serif;font-size:.875rem;line-height:1.65}
 </style>
 </head>
 <body class="antialiased">
@@ -204,6 +216,46 @@ html:has(#onsozPencere[open]){overflow:hidden}
     <figure class="karakter karakter-kart">
       <img src="assets/IMG_3233.jpeg" width="640" height="853" loading="lazy" decoding="async" alt="Elinde telefon ve dizüstü bilgisayar tutan 3D karakter" onerror="this.parentElement.hidden=true">
     </figure>
+  </div>
+  <div class="istemler" aria-labelledby="istemBaslik">
+    <h3 id="istemBaslik" class="text-2xl font-bold">Hazır istem kartları</h3>
+    <p class="mt-2 text-slate-600">Kopyalayın, köşeli parantezli yerleri doldurun ve <a class="underline" href="https://claude.ai" target="_blank" rel="noopener">Claude</a>'a yapıştırın.</p>
+    <ul class="istem-izgara">
+      <li class="istem">
+        <div class="istem-ust"><h4>İlk web siteni oluşturma</h4><button type="button" class="istem-kopya" data-istem="istem1" aria-label="İlk web siteni oluşturma istemini kopyala">Kopyala</button></div>
+        <p class="istem-not">Köşeli parantezlere kendi bilgilerinizi yazın.</p>
+        <pre id="istem1" tabindex="0">Kod bilmiyorum ve ilk web sitemi yapmak istiyorum.
+
+Sitenin konusu: [örnek: kitabımı tanıtmak]
+Kimler ziyaret edecek: [örnek: yeni başlayanlar]
+Olmasını istediğim bölümler: [örnek: tanıtım, hakkımda, iletişim]
+Sevdiğim renkler ve hava: [örnek: sade, krem ve lacivert]
+
+Başlamadan önce eksik bulduğun en fazla 3 şeyi sor. Sonra tek bir index.html dosyası olarak, telefonda da düzgün görünen bir site hazırla. Uydurma bilgi, yorum veya rakam ekleme. Bilmediğin yerleri köşeli parantezle boş bırak. Sonunda dosyayı bilgisayarımda nasıl açacağımı adım adım anlat.</pre>
+      </li>
+      <li class="istem">
+        <div class="istem-ust"><h4>GitHub Pages yayın kontrol listesi</h4><button type="button" class="istem-kopya" data-istem="istem2" aria-label="GitHub Pages yayın kontrol listesi istemini kopyala">Kopyala</button></div>
+        <p class="istem-not">Sitesi hazır olup yayına almak isteyenler için.</p>
+        <pre id="istem2" tabindex="0">Hazır bir index.html dosyam var ve GitHub Pages ile ücretsiz yayınlamak istiyorum. GitHub kullanıcı adım: [kullanıcı adın]
+
+Bana sırayla işaretleyebileceğim bir kontrol listesi hazırla: depo adı ve görünürlüğü, dosyaların yeri, Pages ayarı, yayın adresi, görsel ve bağlantı yolları, telefonda deneme, herkese açık depoda bulunmaması gereken bilgiler (şifre, anahtar, kişisel veri).
+
+Her adımda nereye tıklayacağımı ve doğru yaptığımı nasıl anlayacağımı yaz. Bir adımda takılırsam sana hangi bilgiyi göndermem gerektiğini de belirt.</pre>
+      </li>
+      <li class="istem">
+        <div class="istem-ust"><h4>Mevcut kodda hata ayıklama</h4><button type="button" class="istem-kopya" data-istem="istem3" aria-label="Mevcut kodda hata ayıklama istemini kopyala">Kopyala</button></div>
+        <p class="istem-not">Hata mesajını ve kodu ilgili yerlere yapıştırın.</p>
+        <pre id="istem3" tabindex="0">Kodumda bir sorun var. Kod bilgim az, sade bir dille anlat.
+
+Ne olmasını bekliyordum: [yaz]
+Ne oluyor: [yaz]
+Hata mesajı (varsa): [yapıştır]
+Kod: [yapıştır; şifre ve anahtarları sil]
+
+Önce olası nedeni ve bunu nasıl doğrulayacağımı söyle. Emin değilsen tahmin yürütmeden ek bilgi iste. Sonra en küçük düzeltmeyi yap, hangi satırların neden değiştiğini göster ve düzeldiğini nasıl test edeceğimi anlat.</pre>
+      </li>
+    </ul>
+    <p id="istemDurum" class="sr-only" role="status"></p>
   </div>
   <div id="filtreler" class="mt-8 flex flex-wrap gap-2" role="group" aria-label="Doküman kategorisi"></div>
   <p id="sayac" class="mt-4 text-sm text-slate-500" aria-live="polite"></p>
@@ -385,6 +437,25 @@ $('kitle').innerHTML = KITAP.kitle.map(x => `<li class="flex gap-3"><i data-luci
 $('onNot').textContent = KITAP.onOkuma.not;
 $('onMetin').innerHTML = KITAP.onOkuma.paragraflar.map(p => `<p>${temiz(p)}</p>`).join('')
   + (KITAP.onOkuma.pdf ? `<a class="font-sans font-semibold underline" href="${temiz(KITAP.onOkuma.pdf)}" target="_blank" rel="noopener">Örnek sayfaları oku</a>` : '');
+document.querySelectorAll('.istem-kopya').forEach(btn => {
+  let sayac;
+  btn.onclick = async () => {
+    const el = $(btn.dataset.istem);
+    let oldu = false;
+    try { await navigator.clipboard.writeText(el.textContent); oldu = true; }
+    catch (e) {
+      const sec = getSelection(), r = document.createRange();
+      r.selectNodeContents(el); sec.removeAllRanges(); sec.addRange(r);
+      try { oldu = document.execCommand('copy'); } catch (_) {}
+      if (oldu) sec.removeAllRanges();
+    }
+    clearTimeout(sayac);
+    btn.textContent = oldu ? 'Kopyalandı!' : 'Metin seçildi';
+    btn.classList.toggle('tamam', oldu);
+    $('istemDurum').textContent = oldu ? 'İstem panoya kopyalandı.' : 'Kopyalanamadı. Seçili metni elle kopyalayın.';
+    sayac = setTimeout(() => { btn.textContent = 'Kopyala'; btn.classList.remove('tamam'); $('istemDurum').textContent = ''; }, 2000);
+  };
+});
 const onsoz = $('onsozPencere');
 $('ilkBolum').setAttribute('aria-haspopup','dialog');
 $('ilkBolum').onclick = () => { onsoz.showModal(); onsoz.scrollTop = 0; };
