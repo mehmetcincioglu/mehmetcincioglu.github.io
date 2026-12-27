@@ -27,26 +27,6 @@ const REHBERLER = [
 <h3>En küçük düzeltme istemi</h3><p>“Yalnızca bu hatayı gideren en küçük değişikliği yap. Tasarıma ve çalışan bölümlere dokunma. Hangi satırları neden değiştirdiğini göster.”</p>
 <h3>Mobil kontrol</h3><ul class="kutu"><li>Sayfa yana kaymıyor.</li><li>Menü açılıp kapanıyor.</li><li>Yazılar yakınlaştırmadan okunuyor.</li><li>Düğmeler ve formlar parmakla çalışıyor.</li></ul>
 <h3>Düzeltmeyi denetleyin</h3><p>Olası nedeni ve nasıl doğrulanacağını isteyin. En küçük değişikliği uygulayın, aynı adımları yeniden deneyin ve daha önce çalışan yerleri de kontrol edin.</p>
-<h3>Alıştırma</h3><p>Bir görselin dosya adını kodda bilerek yanlış yazın. Belirtiyi not edin, yukarıdaki bilgilerle Claude'a sorun ve önerdiği kontrolü uygulayın.</p>` },
-{ ad:'Sıfırdan İlk Web Sitesi Yol Haritası', ozet:'Fikirden yayındaki sayfaya altı durak.', metin:`
-<p>Bu yol haritası, hiç kod yazmamış biri içindir. Her adımı bitirmeden sonrakine geçmeyin.</p>
-<h3>1. Sitenin tek amacını yazın</h3><p>Ziyaretçi sayfadan ayrılırken ne yapmış olsun? Tek cümleyle yazın. Örnek: "Kitabımı tanısın ve haber listesine katılsın."</p>
-<h3>2. İçeriği toplayın</h3><p>Başlık, kısa tanıtım, hakkımda yazısı, iletişim yolu ve kullanacağınız görseller. Yalnızca paylaşmaya hakkınız olan görselleri kullanın.</p>
-<h3>3. Claude'a net bir istem yazın</h3><p>Amacı, okuyacak kişiyi, bölümleri ve renk tercihinizi söyleyin. Tek bir index.html dosyası isteyin ve uydurma bilgi eklememesini belirtin.</p>
-<h3>4. Bilgisayarda açıp deneyin</h3><p>Dosyayı index.html adıyla kaydedip tarayıcıda açın. Her bağlantıyı ve düğmeyi tek tek deneyin.</p>
-<h3>5. Düzeltmeleri teker teker isteyin</h3><p>Her seferinde tek bir değişiklik isteyin ve çalışan son sürümün bir kopyasını saklayın.</p>
-<h3>6. Yayınlayın ve telefonda kontrol edin</h3><p>Dosyayı GitHub deposuna yükleyip Pages özelliğini açın. Yayın adresini telefonunuzda deneyin.</p>` },
-{ ad:'GitHub Pages Yayın Kontrol Listesi', ozet:'Yayından önce ve sonra işaretleyin.', metin:`
-<h3>Depo</h3><ul class="kutu"><li>GitHub hesabım var ve giriş yaptım.</li><li>Depo adı kullaniciadim.github.io biçiminde.</li><li>Depo herkese açık (ücretsiz planda Pages için gerekir).</li></ul>
-<h3>Dosyalar</h3><ul class="kutu"><li>index.html deponun ana dizininde.</li><li>Dosya ve görsel adlarında büyük-küçük harf bağlantılarla aynı.</li><li>Depoda şifre, erişim anahtarı veya kişisel belge yok.</li></ul>
-<h3>Pages ayarı</h3><ul class="kutu"><li>Settings &gt; Pages bölümünü açtım.</li><li>Kaynak: Deploy from a branch.</li><li>Dal: main, klasör: / (root). Save düğmesine bastım.</li></ul>
-<h3>Yayından sonra</h3><ul class="kutu"><li>Birkaç dakika bekleyip adresi açtım.</li><li>Telefonda menü, görseller ve düğmeler çalışıyor.</li><li>Formlardan deneme iletisi geldi.</li></ul>
-<p>Sayfa açılmıyorsa dosya adının tam olarak index.html olduğunu ve Actions sekmesinde hata olup olmadığını kontrol edin.</p>` },
-{ ad:'Yapay Zekâ İle Hata Çözme Pratiği', ozet:'Sorunu doğru anlatın, düzeltmeyi doğrulayın.', metin:`
-<h3>Önce hatayı yakalayın</h3><p>Sorunu yeniden oluşturun. Ne yaptığınızı, ne beklediğinizi ve ne olduğunu ayrı ayrı yazın. Ekranda hata iletisi varsa aynen kopyalayın.</p>
-<h3>Claude'a şu bilgileri verin</h3><ul><li>Beklenen davranış ve gerçekleşen davranış</li><li>Hata iletisinin tamamı</li><li>İlgili kod</li><li>Cihaz ve tarayıcı</li><li>En son neyi değiştirdiğiniz</li></ul>
-<p>Göndermeden önce şifre, anahtar ve kişisel verileri silin.</p>
-<h3>Düzeltmeyi denetleyin</h3><p>Olası nedeni ve nasıl doğrulanacağını isteyin. En küçük değişikliği uygulayın, aynı adımları yeniden deneyin ve daha önce çalışan yerleri de kontrol edin.</p>
 <h3>Alıştırma</h3><p>Bir görselin dosya adını kodda bilerek yanlış yazın. Belirtiyi not edin, yukarıdaki bilgilerle Claude'a sorun ve önerdiği kontrolü uygulayın.</p>` }];
 
 document.head.insertAdjacentHTML('beforeend', `<style>
