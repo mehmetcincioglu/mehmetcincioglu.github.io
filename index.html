@@ -120,6 +120,23 @@ html:has(#onsozPencere[open]){overflow:hidden}
 .medya-kapak{display:flex;gap:1rem;align-items:center}
 .medya-kapak a{display:inline-block;padding:.25rem 0;font-weight:600;text-decoration:underline}
 </style>
+<style>
+/* Videolar: tıklanınca yüklenen YouTube oynatıcı */
+.video-izgara{display:grid;gap:1.25rem;margin-top:2rem;grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.video-kart{background:#fff;border:1px solid #E7E2D8;border-radius:8px;overflow:hidden}
+.video-oynat{position:relative;display:block;width:100%;aspect-ratio:9/16;background:#0f1628;border:0;padding:0;cursor:pointer}
+.video-oynat img{width:100%;height:100%;object-fit:cover}
+.video-oynat span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:rgba(217,119,6,.92);display:flex;align-items:center;justify-content:center}
+.video-oynat span::after{content:"";margin-left:5px;border-left:20px solid #1E293B;border-top:12px solid transparent;border-bottom:12px solid transparent}
+.video-kart iframe{display:block;width:100%;aspect-ratio:9/16;border:0}
+.video-kart h3{padding:.875rem 1rem;font-size:1rem;font-weight:700;line-height:1.4}
+/* Telefonda ilk ekran: kapak küçülür, kayıt düğmesi ilk ekrana gelir */
+@media (max-width:767px){
+#kitabim{gap:1.5rem;padding-top:5.5rem;padding-bottom:3.5rem}
+#kitabim .sahne{gap:0;padding:0}
+.kitap{width:min(165px,42vw);--kalinlik:28px}
+}
+</style>
 </head>
 <body class="antialiased">
 
@@ -133,6 +150,7 @@ html:has(#onsozPencere[open]){overflow:hidden}
       <li><a class="block py-2 hover:text-kiremit" href="#kitabim">Kitabım</a></li>
       <li><a class="block py-2 hover:text-kiremit" href="#kitap">Kitap Detayı</a></li>
       <li><a class="block py-2 hover:text-kiremit" href="#dokumanlar">Eğitim Dokümanları</a></li>
+      <li><a class="block py-2 hover:text-kiremit" href="#videolar">Videolar</a></li>
       <li><a class="block py-2 hover:text-kiremit" href="#hakkimda">Hakkımda</a></li>
       <li><a class="block py-2 hover:text-kiremit" href="#iletisim">İletişim</a></li>
     </ul>
@@ -284,6 +302,16 @@ Kod: [yapıştır; şifre ve anahtarları sil]
   <ul style="display:none" id="kartlar" class="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></ul>
 </section>
 
+<section id="videolar" class="border-t border-cizgi">
+  <div class="mx-auto max-w-6xl px-5 py-20">
+    <h2 class="text-3xl font-bold">Eğitim videoları</h2>
+    <p class="mt-3 max-w-2xl text-slate-600">Claude ve GitHub'ı kısa, uygulamalı videolarla anlatıyorum. Yeni videolar <strong>Mehmet ile Yapay Zeka</strong> YouTube kanalında yayımlanıyor.</p>
+    <a id="youtubeKanal" href="https://www.youtube.com/@MehmetileYapayZeka" target="_blank" rel="noopener" class="mt-6 inline-flex items-center gap-2 rounded-md bg-kiremit px-6 py-3 font-semibold text-lacivert hover:bg-amber-500"><i data-lucide="youtube" class="h-5 w-5"></i>YouTube kanalına git</a>
+    <ul id="videoListesi" class="video-izgara"></ul>
+    <p id="videoNot" class="mt-6 text-slate-600">İlk videolar çok yakında burada olacak. Haberdar olmak için kanala abone olabilirsiniz.</p>
+  </div>
+</section>
+
 <section id="hakkimda" class="border-t border-cizgi bg-white">
   <div class="mx-auto grid max-w-6xl gap-14 px-5 py-20 md:grid-cols-2">
     <div>
@@ -423,6 +451,10 @@ const DOKUMANLAR = [
   { kat:'kagit', ad:'ilk-depo-kontrol-listesi', baslik:'İlk Depo Kontrol Listesi', aciklama:'Yayınlamadan önce gözden geçirin.', dosya:'',
     metin:'[ ] Depoya anlaşılır bir ad verdim.\n[ ] README dosyası ekledim.\n[ ] Şifre veya anahtar yüklemedim.\n[ ] Kişisel veri içeren dosya yok.\n[ ] Commit mesajlarım değişikliği anlatıyor.\n[ ] Yayın bağlantısını telefonda denedim.' }
 ];
+/* VİDEOLAR: yeni video çıkınca buraya ekleyin. id = YouTube adresindeki kimlik (shorts/ sonrası) */
+const VIDEOLAR = [
+  // { id:'abcDEF12345', baslik:'Claude ile ilk istem' },
+];
 const KATEGORILER = { tumu:'Tümü', rehber:'Rehberler', sunum:'Sunumlar', kagit:'Çalışma Kâğıtları' };
 const ROZET = { rehber:['Rehber','file-text'], sunum:['Sunum','presentation'], kagit:['Çalışma kâğıdı','clipboard-list'] };
 
@@ -532,16 +564,27 @@ function formBagla(formId, durumId, adres, basari) {
 }
 formBagla('liste', 'listeDurum', AYARLAR.listeAdresi, 'Listeye eklendiniz.');
 formBagla('form', 'formDurum', AYARLAR.mesajAdresi, 'Mesajınız iletildi.');
-const KVKK = `TASLAK: yayından önce bir hukukçuya inceletin.
-
-Veri sorumlusu: Mehmet Cincioğlu.
+const KVKK = `Veri sorumlusu: Mehmet Cincioğlu.
 İşlenen veriler: ad soyad, e-posta adresi ve iletişim formuna yazdığınız mesaj.
 Ziyaret istatistikleri: çerez kullanmayan GoatCounter hizmetiyle sayfa ve düğme kullanımı sayılır.
+Videolar: önizleme görselleri YouTube sunucularından gelir; bir videoyu başlattığınızda YouTube (Google) oynatıcısı yüklenir.
 Amaç: kitabın yayın duyurusunu göndermek ve mesajınızı yanıtlamak.
 Toplama yöntemi ve hukuki sebep: bu sitedeki formlar; açık rızanız ve talebinizin yanıtlanması.
 Aktarım: form verileri, yurt dışında (ABD) bulunan Formspree hizmeti üzerinden iletilir.
 Saklama: duyuru yapılıncaya veya silinmesini isteyinceye kadar.
 Haklarınız: 6698 sayılı Kanun'un 11. maddesindeki haklarınız için iletişim formundan yazabilirsiniz.`;
+/* Videolar: önizleme görseli; oynatıcı yalnızca tıklanınca yüklenir */
+if (VIDEOLAR.length) {
+  $('videoNot').remove();
+  $('videoListesi').innerHTML = VIDEOLAR.map(v => `<li class="video-kart"><button type="button" class="video-oynat" data-video="${temiz(v.id)}" aria-label="${temiz(v.baslik)} videosunu oynat"><img src="https://i.ytimg.com/vi/${temiz(v.id)}/hqdefault.jpg" alt="" loading="lazy"><span></span></button><h3>${temiz(v.baslik)}</h3></li>`).join('');
+  $('videoListesi').addEventListener('click', e => {
+    const b = e.target.closest('[data-video]'); if (!b) return;
+    const f = document.createElement('iframe');
+    f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.dataset.video)}?autoplay=1&rel=0`;
+    f.title = b.getAttribute('aria-label'); f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
+    b.replaceWith(f);
+  });
+}
 document.querySelectorAll('[data-kvkk]').forEach(b => b.onclick = () => goster('Aydınlatma metni', KVKK));
 if (!KITAP.yorumlar.length) ['yorumBaslik','yorumNot','yorumlar'].forEach(i => $(i).remove());
 else $('yorumlar').innerHTML = KITAP.yorumlar.map(y => `<figure class="rounded-lg border border-cizgi bg-kagit p-6"><blockquote class="font-serif italic leading-loose">${temiz(y.metin)}</blockquote><figcaption class="mt-4 text-sm font-semibold">${temiz(y.kisi)}, ${temiz(y.unvan)}</figcaption></figure>`).join('');

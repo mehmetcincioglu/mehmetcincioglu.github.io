@@ -10,6 +10,8 @@
     ['.oku-yazdir', 'rehber-pdf'],
     ['.istem-kopya', 'istem-kopyala'],         // sonuna istem kimliği eklenir
     ['#medyaKiti', 'medya-kiti-ac'],
+    ['#youtubeKanal', 'youtube-kanal'],
+    ['[data-video]', 'video-oynat'],         // sonuna video kimliği eklenir
     ['#medyaPencere a[download]', 'kapak-indir'],
     ['a[href="#iletisim"]', 'menu-iletisim']
   ];
@@ -18,7 +20,7 @@
     for (const [secici, ad] of tiklamalar) {
       const el = e.target.closest(secici);
       if (!el) continue;
-      const ek = el.dataset.rehber ?? el.dataset.istem;
+      const ek = el.dataset.rehber ?? el.dataset.istem ?? el.dataset.video;
       say(ek === undefined ? ad : `${ad}-${ek}`);
       break;
     }
@@ -41,7 +43,7 @@
       izle.unobserve(g.target);
     }, 2000));
   }), { rootMargin: '-50% 0px -50% 0px' });
-  ['kitap', 'dokumanlar', 'hakkimda'].forEach(id => {
+  ['kitap', 'dokumanlar', 'videolar', 'hakkimda'].forEach(id => {
     const el = document.getElementById(id);
     if (el) izle.observe(el);
   });
