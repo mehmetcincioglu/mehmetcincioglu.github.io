@@ -236,13 +236,14 @@ html:has(#onsozPencere[open]){overflow:hidden}
   <div class="kutuphane-ust">
     <div>
       <h2 class="text-3xl font-bold">Eğitim dokümanları kütüphanesi</h2>
-  <p class="mt-3 max-w-2xl text-slate-600">Ücretsiz. Üyelik istemez. Bir konu seçin ve okuyun; indirme dosyaları hazırlanıyor.</p>
+  <p class="mt-3 max-w-2xl text-slate-600">Ücretsiz. Üyelik istemez. Okuyun, PDF olarak kaydedin.</p>
     </div>
     <figure class="karakter karakter-kart">
       <img src="assets/IMG_3233.jpeg" width="640" height="853" loading="lazy" decoding="async" alt="Elinde telefon ve dizüstü bilgisayar tutan 3D karakter" onerror="this.parentElement.hidden=true">
     </figure>
   </div>
-  <div class="istemler" aria-labelledby="istemBaslik">
+  <div id="rehberler"></div>
+<div class="istemler" aria-labelledby="istemBaslik">
     <h3 id="istemBaslik" class="text-2xl font-bold">Hazır istem kartları</h3>
     <p class="mt-2 text-slate-600">Kopyalayın, köşeli parantezli yerleri doldurun ve <a class="underline" href="https://claude.ai" target="_blank" rel="noopener">Claude</a>'a yapıştırın.</p>
     <ul class="istem-izgara">
@@ -568,5 +569,6 @@ addEventListener('load', ikonlar);
 $('yil').textContent = new Date().getFullYear();
 ciz();
 </script>
+<script src="kutuphane.js"></script>
 </body>
 </html>
