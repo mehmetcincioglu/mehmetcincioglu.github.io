@@ -12,6 +12,7 @@
     ['#medyaKiti', 'medya-kiti-ac'],
     ['#youtubeKanal', 'youtube-kanal'],
     ['[data-video]', 'video-oynat'],         // sonuna video kimliği eklenir
+    ['#medyaPencere a[href$="yazar-fotografi.jpeg"][download]', 'yazar-foto-indir'],
     ['#medyaPencere a[download]', 'kapak-indir'],
     ['a[href="#iletisim"]', 'menu-iletisim']
   ];
