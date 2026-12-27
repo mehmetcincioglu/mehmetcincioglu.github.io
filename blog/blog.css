@@ -44,3 +44,6 @@ footer div{max-width:760px;margin:0 auto;padding:20px}
 .paylas a:hover{border-color:#d97706;color:#d97706}
 .geri{display:inline-flex;align-items:center;gap:6px;margin:0 0 18px;padding:8px 14px;border:1px solid #e5e1d8;border-radius:6px;background:#fff;color:#1E293B;text-decoration:none;font-size:15px}
 .geri:hover{border-color:#d97706;color:#d97706}
+.gezinti{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
+.gezinti .geri{margin:0}
+button.geri{font:inherit;font-size:15px;cursor:pointer}
