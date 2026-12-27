@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude ile ilk web sayfanızı GitHub Pages'te ücretsiz yayınlayın | Mehmet Cincioğlu</title>
+<meta name="description" content="Claude'a tek dosyalık bir sayfa yazdırıp GitHub Pages ile ücretsiz yayına almanın altı adımı: istek örneği, depo kurulumu ve sık karşılaşılan sorunlar.">
+<link rel="canonical" href="https://mehmetcincioglu.github.io/blog/claude-ile-ilk-sitenizi-yayinlayin/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Claude ile ilk web sayfanızı GitHub Pages'te ücretsiz yayınlayın | Mehmet Cincioğlu">
+<meta property="og:description" content="Claude'a tek dosyalık bir sayfa yazdırıp GitHub Pages ile ücretsiz yayına almanın altı adımı: istek örneği, depo kurulumu ve sık karşılaşılan sorunlar.">
+<meta property="og:url" content="https://mehmetcincioglu.github.io/blog/claude-ile-ilk-sitenizi-yayinlayin/">
+<meta property="og:image" content="https://mehmetcincioglu.github.io/assets/IMG_3236.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/blog/blog.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Claude ile ilk web sayfanızı GitHub Pages'te ücretsiz yayınlayın", "datePublished": "2026-12-27", "author": {"@type": "Person", "name": "Mehmet Cincioğlu", "url": "https://mehmetcincioglu.github.io/"}, "inLanguage": "tr", "mainEntityOfPage": "https://mehmetcincioglu.github.io/blog/claude-ile-ilk-sitenizi-yayinlayin/"}</script>
+</head>
+<body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<header><nav aria-label="Ana menü"><a class="ad" href="/">Mehmet Cincioğlu</a>
+<ul><li><a href="/#kitabim">Kitabım</a></li><li><a href="/blog/">Blog</a></li><li><a href="/#videolar">Videolar</a></li><li><a href="/#iletisim">İletişim</a></li></ul></nav></header>
+<main id="icerik">
+<article>
+<p class="ust">27 Aralık 2026 · Mehmet Cincioğlu · Okuma süresi yaklaşık 5 dakika</p>
+<h1>Claude ile ilk web sayfanızı GitHub Pages'te ücretsiz yayınlayın</h1>
+<p class="ozet">Kod bilmeden bir web sayfası yayınlamak sandığınızdan kolay. Bu yazıda Claude'a tek dosyalık bir sayfa yazdırıp GitHub Pages ile ücretsiz olarak nasıl yayına alacağınızı altı adımda anlatıyorum.</p>
+
+<div class="kutu"><strong>Neye ihtiyacınız var?</strong>
+<ul class="liste"><li>Bir Claude hesabı. Bu iş için ücretsiz plan yeterli.</li><li>Ücretsiz bir GitHub hesabı.</li><li>Bir bilgisayar ve tarayıcı.</li></ul></div>
+
+<h2>1. Fikrinizi tek cümleyle yazın</h2>
+<p>Ne yapmak istediğinizi bir cümlede toplayın. Örneğin: "El yapımı takılarımı tanıtan, iletişim bilgilerimin bulunduğu tek sayfalık bir site." Cümle ne kadar netse Claude'un yanıtı da o kadar isabetli olur.</p>
+
+<h2>2. Claude'dan tek dosyalık bir sayfa isteyin</h2>
+<p>Claude'a sayfanın bölümlerini ve uyması gereken kuralları yazın. Şu isteği kendi konunuza göre uyarlayabilirsiniz:</p>
+<pre><code>Bana tek dosyalık bir index.html yaz.
+Konu: el yapımı takılarımı tanıtan kişisel sayfa.
+Bölümler: başlık, kısa tanıtım, üç ürün kartı, iletişim.
+Tüm CSS dosyanın içinde olsun, dış kütüphane kullanma.
+Telefonda da düzgün görünsün ve Türkçe karakterler doğru görünsün.</code></pre>
+<p>Tek dosya istemek işi kolaylaştırır: yükleyeceğiniz yalnızca bir dosya olur.</p>
+
+<h2>3. Dosyayı kaydedip tarayıcıda deneyin</h2>
+<p>Claude'un verdiği kodu bir metin düzenleyicisine yapıştırın ve <code>index.html</code> adıyla kaydedin. Dosyaya çift tıkladığınızda sayfa tarayıcıda açılır. Beğenmediğiniz bir yer varsa Claude'a yazın ve güncel dosyayı isteyin. Bu döngüyü sayfa istediğiniz gibi olana kadar sürdürebilirsiniz.</p>
+
+<h2>4. GitHub'da depo oluşturun</h2>
+<ol>
+<li>GitHub'da sağ üstteki <strong>+</strong> menüsünden <strong>New repository</strong> seçeneğine tıklayın.</li>
+<li>Depo adını <code>kullaniciadi.github.io</code> olarak yazın. Buradaki kullanıcı adı, GitHub kullanıcı adınızın küçük harfle yazılmış hâlidir.</li>
+<li>Görünürlüğü <strong>Public</strong> olarak bırakın. Ücretsiz planda GitHub Pages yalnızca herkese açık depolarda çalışır.</li>
+<li><strong>Create repository</strong> düğmesine tıklayın.</li>
+</ol>
+
+<h2>5. Dosyanızı yükleyin</h2>
+<p>Depo sayfasında <strong>Add file</strong> menüsünden <strong>Upload files</strong> seçeneğini açın. <code>index.html</code> dosyanızı sürükleyip bırakın ve <strong>Commit changes</strong> düğmesine tıklayın. Dosyanın deponun ana klasöründe durduğundan emin olun.</p>
+
+<h2>6. Yayını kontrol edin</h2>
+<p>Deponun <strong>Settings</strong> sekmesinde sol menüden <strong>Pages</strong> bölümünü açın. Kaynak olarak <strong>Deploy from a branch</strong>, dal olarak <strong>main</strong> ve klasör olarak <strong>/ (root)</strong> seçili olmalı. Yayının görünmesi 10 dakikaya kadar sürebilir. Ardından <code>https://kullaniciadi.github.io</code> adresinde sayfanızı görebilirsiniz.</p>
+
+<h2>Sık karşılaşılan sorunlar</h2>
+<ul class="liste">
+<li><strong>Sayfa 404 hatası veriyor:</strong> Depo adının hesap adınızla aynı ve küçük harf olduğunu kontrol edin, birkaç dakika bekleyip yeniden deneyin.</li>
+<li><strong>Sayfa boş ya da başka bir şey görünüyor:</strong> Dosya adının tam olarak <code>index.html</code> olduğunu ve bir klasörün içinde değil, deponun ana klasöründe durduğunu kontrol edin.</li>
+<li><strong>Türkçe karakterler bozuk:</strong> Claude'dan sayfanın başına <code>&lt;meta charset="utf-8"&gt;</code> satırını eklemesini isteyin.</li>
+<li><strong>Depo özel (Private):</strong> Ücretsiz planda yayın için depoyu herkese açık yapmanız gerekir.</li>
+</ul>
+
+<h2>Sonraki adım</h2>
+<p>Sayfanızı güncellemek istediğinizde mevcut dosyayı Claude'a verip ne değişmesini istediğinizi yazmanız, sonra yeni dosyayı aynı yolla yüklemeniz yeterli. Her yükleme GitHub'da bir kayıt olarak saklanır; bir şey ters giderse önceki sürüme dönebilirsiniz.</p>
+</article>
+<section class="cta">
+<h2>Kitap çıktığında haber alın</h2>
+<p>Claude ile istek yazmayı, GitHub'da sürüm takibini ve üç projeyi adım adım kurmayı <strong>Claude AI ve GitHub</strong> kitabımda anlatıyorum. Uygulamalı videolar için <a href="https://www.youtube.com/@MehmetileYapayZeka">Mehmet ile Yapay Zeka</a> kanalına da göz atabilirsiniz.</p>
+<a class="dugme" href="/#bekleme">Bekleme listesine katıl</a>
+</section>
+</main>
+<footer><div>© Mehmet Cincioğlu · Bu site ve kitap bağımsızdır; Anthropic veya GitHub ile resmî bir bağı yoktur. · <a href="/">Ana sayfa</a></div></footer>
+</body>
+</html>
