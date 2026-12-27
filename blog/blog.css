@@ -38,3 +38,7 @@ p code,li code{background:#efece4;padding:1px 5px;border-radius:4px}
 img{max-width:100%;height:auto;border-radius:10px}
 footer{border-top:1px solid #e5e1d8;font-size:14px;color:#64748b}
 footer div{max-width:760px;margin:0 auto;padding:20px}
+.paylas{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:32px 0 0;font-size:15px}
+.paylas span{color:#64748b;font-weight:600}
+.paylas a{border:1px solid #e5e1d8;background:#fff;border-radius:6px;padding:7px 12px;text-decoration:none;color:#1E293B}
+.paylas a:hover{border-color:#d97706;color:#d97706}
