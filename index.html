@@ -283,9 +283,9 @@ Kod: [yapıştır; şifre ve anahtarları sil]
     </ul>
     <p id="istemDurum" class="sr-only" role="status"></p>
   </div>
-  <div id="filtreler" class="mt-8 flex flex-wrap gap-2" role="group" aria-label="Doküman kategorisi"></div>
-  <p id="sayac" class="mt-4 text-sm text-slate-500" aria-live="polite"></p>
-  <ul id="kartlar" class="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></ul>
+  <div style="display:none" id="filtreler" class="mt-8 flex flex-wrap gap-2" role="group" aria-label="Doküman kategorisi"></div>
+  <p style="display:none" id="sayac" class="mt-4 text-sm text-slate-500" aria-live="polite"></p>
+  <ul style="display:none" id="kartlar" class="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></ul>
 </section>
 
 <!-- 5. YAZAR & İLETİŞİM -->
@@ -569,6 +569,6 @@ addEventListener('load', ikonlar);
 $('yil').textContent = new Date().getFullYear();
 ciz();
 </script>
-<script src="kutuphane.js?v=3"></script>
+<script src="kutuphane.js?v=4"></script>
 </body>
 </html>
