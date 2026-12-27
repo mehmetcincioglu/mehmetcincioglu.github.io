@@ -198,7 +198,7 @@ html:has(#onsozPencere[open]){overflow:hidden}
         <input type="hidden" name="_subject" value="Kitap bekleme listesi"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
         <label class="block text-sm font-semibold">Ad Soyad<input name="ad" required autocomplete="name" class="mt-1 w-full rounded-md border border-slate-500 bg-kagit px-3 py-3 text-base font-normal text-lacivert"></label>
         <label class="block text-sm font-semibold">E-posta<input name="eposta" type="email" required autocomplete="email" class="mt-1 w-full rounded-md border border-slate-500 bg-kagit px-3 py-3 text-base font-normal text-lacivert"></label>
-        <button class="w-full rounded-md bg-kiremit px-6 py-3.5 font-semibold text-lacivert hover:bg-amber-500">Listeye katıl</button>
+        <button type="submit" class="w-full rounded-md bg-kiremit px-6 py-3.5 font-semibold text-lacivert hover:bg-amber-500">Listeye katıl</button>
         <p class="text-xs text-slate-300">Bilgileriniz yalnızca bu kitabın yayın duyurusu için kullanılır. Listeden çıkmak için iletişim formundan yazabilirsiniz. <button type="button" data-kvkk class="underline">Aydınlatma metni</button></p>
         <p id="listeDurum" class="text-sm font-medium" role="status"></p>
       </form>
@@ -310,7 +310,7 @@ Kod: [yapıştır; şifre ve anahtarları sil]
         <label class="block text-sm font-semibold">Adınız soyadınız<input name="ad" required autocomplete="name" class="mt-1 w-full rounded-md border border-slate-300 bg-kagit px-3 py-3 text-base font-normal"></label>
         <label class="block text-sm font-semibold">E-posta<input name="eposta" type="email" required autocomplete="email" class="mt-1 w-full rounded-md border border-slate-300 bg-kagit px-3 py-3 text-base font-normal"></label>
         <label class="block text-sm font-semibold">Mesajınız<textarea name="mesaj" rows="4" required class="mt-1 w-full rounded-md border border-slate-300 bg-kagit px-3 py-3 text-base font-normal"></textarea></label>
-        <button class="w-full rounded-md bg-kiremit px-6 py-3.5 font-semibold text-lacivert hover:bg-amber-500">Mesajı gönder</button>
+        <button type="submit" class="w-full rounded-md bg-kiremit px-6 py-3.5 font-semibold text-lacivert hover:bg-amber-500">Mesajı gönder</button>
         <p class="text-xs text-slate-500"><button type="button" data-kvkk class="underline">Kişisel veriler hakkında aydınlatma metni</button></p>
         <p id="formDurum" class="text-sm font-medium" role="status"></p>
       </form>
@@ -517,7 +517,7 @@ $('onsozHaber').onclick = () => {
 };
 /* Formlar: Formspree adresine gönderir */
 function formBagla(formId, durumId, adres, basari) {
-  const form = $(formId), d = $(durumId), dugme = form.querySelector('button:not([type])');
+  const form = $(formId), d = $(durumId), dugme = form.querySelector('button[type=submit]');
   form.addEventListener('submit', async e => {
     e.preventDefault();
     if (!adres) { d.textContent = 'Bu form henüz açılmadı. Bilgileriniz gönderilmedi.'; return; }
