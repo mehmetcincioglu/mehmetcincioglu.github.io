@@ -10,6 +10,9 @@
 <meta property="og:title" content="Claude AI ve GitHub | Mehmet Cincioğlu">
 <meta property="og:description" content="Kod bilmeden yapay zekâ desteğiyle kendi web sitenizi oluşturun. Kitap ön okuması, 3 uygulamalı rehber ve hazır istemler ücretsiz.">
 <link rel="canonical" href="https://mehmetcincioglu.github.io/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:url" content="https://mehmetcincioglu.github.io/">
 <meta property="og:image" content="https://mehmetcincioglu.github.io/assets/IMG_3236.jpeg">
 <meta property="og:image:width" content="1200">
@@ -217,6 +220,7 @@ html:has(#onsozPencere[open]){overflow:hidden}
         <input type="hidden" name="_subject" value="Kitap bekleme listesi"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
         <label class="block text-sm font-semibold">Ad Soyad<input name="ad" required autocomplete="name" class="mt-1 w-full rounded-md border border-slate-500 bg-kagit px-3 py-3 text-base font-normal text-lacivert"></label>
         <label class="block text-sm font-semibold">E-posta<input name="eposta" type="email" required autocomplete="email" class="mt-1 w-full rounded-md border border-slate-500 bg-kagit px-3 py-3 text-base font-normal text-lacivert"></label>
+        <label class="flex gap-2 text-sm" style="align-items:flex-start"><input type="checkbox" name="onay" value="evet" required class="mt-1 h-4 w-4 shrink-0" style="accent-color:#d97706"><span>Yayın duyurusu için e-posta almayı kabul ediyorum ve <button type="button" data-kvkk class="underline">aydınlatma metnini</button> okudum.</span></label>
         <button type="submit" class="w-full rounded-md bg-kiremit px-6 py-3.5 font-semibold text-lacivert hover:bg-amber-500">Listeye katıl</button>
         <p class="text-xs text-slate-300">Bilgileriniz yalnızca bu kitabın yayın duyurusu için kullanılır. Listeden çıkmak için iletişim formundan yazabilirsiniz. <button type="button" data-kvkk class="underline">Aydınlatma metni</button></p>
         <p id="listeDurum" class="text-sm font-medium" role="status"></p>
