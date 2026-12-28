@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://mehmetcincioglu.github.io/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://mehmetcincioglu.github.io/blog/</loc>
@@ -15,5 +15,21 @@
   <url>
     <loc>https://mehmetcincioglu.github.io/blog/claude-modelleri/</loc>
     <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://mehmetcincioglu.github.io/claude-kitap/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://mehmetcincioglu.github.io/rehber/ilk-web-sitesi/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://mehmetcincioglu.github.io/rehber/github-pages-yayinlama/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://mehmetcincioglu.github.io/rehber/claude-ile-hata-ayiklama/</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
 </urlset>

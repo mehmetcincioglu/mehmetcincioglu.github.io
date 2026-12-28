@@ -60,7 +60,7 @@ html:has(#okuPencere[open]){overflow:hidden}
 </style>`);
 
 document.getElementById('rehberler').innerHTML = `<div class="rehberler"><h3 class="text-2xl font-bold">Uygulamalı rehber dokümanları</h3><ul class="rehber-izgara">${REHBERLER.map((r,i) =>
-  `<li class="rehber"><h4>${r.ad}</h4><p>${r.ozet}</p><button type="button" data-rehber="${i}" aria-haspopup="dialog" aria-label="${r.ad}: oku ve PDF kaydet">Oku &amp; PDF Kaydet</button></li>`).join('')}</ul></div>`;
+  `<li class="rehber"><h4>${r.ad}</h4><p>${r.ozet}</p><button type="button" data-rehber="${i}" aria-haspopup="dialog" aria-label="${r.ad}: oku ve PDF kaydet">Oku &amp; PDF Kaydet</button> <a href="/rehber/${["ilk-web-sitesi", "github-pages-yayinlama", "claude-ile-hata-ayiklama"][i]}/" aria-label="${r.ad}: sayfa olarak aç" style="display:inline-block;margin-top:.6rem;text-decoration:underline">Sayfa olarak aç</a></li>`).join('')}</ul></div>`;
 
 document.body.insertAdjacentHTML('beforeend', `<dialog id="okuPencere" aria-labelledby="okuBaslik">
 <div class="oku-ust"><button type="button" class="oku-yazdir">PDF Kaydet / Yazdır</button><button type="button" class="onsoz-kapat">Kapat ✕</button></div>

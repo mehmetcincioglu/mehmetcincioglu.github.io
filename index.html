@@ -2,6 +2,7 @@
 <html lang="tr" class="scroll-smooth">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://i.ytimg.com https://mehmetcincioglu.goatcounter.com; font-src 'self'; connect-src 'self' https://formspree.io https://mehmetcincioglu.goatcounter.com; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' https://formspree.io">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Claude AI ve GitHub | Mehmet Cincioğlu</title>
 <meta name="description" content="Mehmet Cincioğlu'nun kaleminden: Kod bilmeden Claude AI ve GitHub kullanarak kendi web sitenizi ve projelerinizi sıfırdan yayına alma rehberi.">
@@ -23,7 +24,7 @@
 <meta name="twitter:description" content="Claude AI ve GitHub ile fikrinizi yayına taşıyın. Kitap ön okuması ve 3 ücretsiz rehber yayında.">
 <meta name="twitter:image" content="https://mehmetcincioglu.github.io/assets/IMG_3236.jpeg">
 <meta name="twitter:image:alt" content="Claude AI ve GitHub kitabı, Mehmet Cincioğlu">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "name": "Claude AI ve GitHub", "alternativeHeadline": "Sıfırdan ileri seviyeye başucu rehberi", "author": {"@type": "Person", "name": "Mehmet Cincioğlu", "url": "https://mehmetcincioglu.github.io/", "sameAs": ["https://www.youtube.com/@MehmetileYapayZeka", "https://github.com/mehmetcincioglu"]}, "inLanguage": "tr", "numberOfPages": 320, "creativeWorkStatus": "Yayıma hazırlanıyor", "keywords": "Claude AI, GitHub, Git iş akışları, büyük dil modelleri, yazılım otomasyonu"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "image": "https://mehmetcincioglu.github.io/assets/IMG_3217.jpeg", "name": "Claude AI ve GitHub", "alternativeHeadline": "Sıfırdan ileri seviyeye başucu rehberi", "author": {"@type": "Person", "name": "Mehmet Cincioğlu", "url": "https://mehmetcincioglu.github.io/", "sameAs": ["https://www.youtube.com/@MehmetileYapayZeka", "https://github.com/mehmetcincioglu"]}, "inLanguage": "tr", "numberOfPages": 320, "creativeWorkStatus": "Yayıma hazırlanıyor", "keywords": "Claude AI, GitHub, Git iş akışları, büyük dil modelleri, yazılım otomasyonu"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kod bilmem gerekiyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Kitap yeni başlayanları da hedefliyor; temel bilgisayar kullanımı yeterli."}}, {"@type": "Question", "name": "Dokümanlar ücretli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır, bu sayfadaki dokümanlar ücretsizdir."}}, {"@type": "Question", "name": "Kitap ne zaman çıkacak?", "acceptedAnswer": {"@type": "Answer", "text": "Baskı hazırlığı sürüyor. Tarih netleşince bu sayfada duyurulacak."}}, {"@type": "Question", "name": "Claude ücretli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Claude'u ücretsiz planla deneyebilirsiniz. Kitaptaki bazı araçlar, örneğin Claude Code, ücretli bir plan gerektirebilir; güncel planları Anthropic'in sitesinden kontrol edin."}}, {"@type": "Question", "name": "GitHub hesabı gerekiyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Evet, ücretsiz bir GitHub hesabı yeterli. Herkese açık depolarda GitHub Pages ile yayınlamak da ücretsizdir."}}, {"@type": "Question", "name": "Kitaptaki kodları nerede bulurum?", "acceptedAnswer": {"@type": "Answer", "text": "Kitaptaki QR kodları kitap içerikleri sayfasına gider. Örnek kodlar, şablonlar ve üç projenin dosyaları orada."}}, {"@type": "Question", "name": "Kitapta Claude Code da anlatılıyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Bölüm 9 Claude Code ve MCP'yi, Bölüm 10 GitHub Actions ile otomasyonu anlatıyor."}}]}</script>
 <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/merriweather-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -182,7 +183,7 @@ main:focus{outline:none}
       <div class="sirt"></div>
       <div class="yaprak"></div>
       <div class="yuz on">
-        <picture><source srcset="assets/IMG_3217.webp" type="image/webp"><img src="assets/IMG_3217.jpeg" width="800" height="1200" alt="Claude AI ve GitHub kitabının ön kapağı" fetchpriority="high" class="h-full w-full object-cover"></picture>
+        <picture><source srcset="assets/claude-ai-ve-github-kapak-400.webp 400w, assets/claude-ai-ve-github-kapak-800.webp 800w" sizes="(min-width: 768px) 320px, 75vw" type="image/webp"><img src="assets/IMG_3217.jpeg" width="800" height="1200" alt="Claude AI ve GitHub kitabının ön kapağı" fetchpriority="high" class="h-full w-full object-cover"></picture>
         <div class="absolute inset-0" style="box-shadow:inset 10px 0 14px -8px rgba(0,0,0,.6),inset 13px 0 0 -12px rgba(255,255,255,.25)"></div>
       </div>
     </div>
@@ -196,7 +197,7 @@ main:focus{outline:none}
     <p class="mt-5 max-w-xl leading-relaxed" data-k="arkaKapak">Yapay zekâ ile çalışmak, ne istediğinizi iyi anlatmakla başlar. Bu rehber, Claude ile üretmeyi ve GitHub ile ürettiğinizi korumayı proje odaklı bir anlatımla bir araya getiriyor.</p>
     <div class="mt-8 flex flex-col gap-3 sm:flex-row">
       <a href="#bekleme" class="inline-flex items-center justify-center gap-2 rounded-md bg-kiremit px-6 py-3.5 font-semibold text-lacivert hover:bg-amber-500"><i data-lucide="bell" class="h-5 w-5"></i>Yayın Durumu</a>
-      <button id="ilkBolum" class="inline-flex items-center justify-center gap-2 rounded-md border-2 border-lacivert px-6 py-3 font-semibold hover:bg-lacivert hover:text-kagit"><i data-lucide="file-text" class="h-5 w-5"></i>İlk Sayfaları Oku</button>
+      <button id="ilkBolum" class="inline-flex items-center justify-center gap-2 rounded-md border-2 border-lacivert px-6 py-3 font-semibold hover:bg-lacivert hover:text-kagit"><i data-lucide="file-text" class="h-5 w-5"></i>Önsözden Bir Parça</button>
     </div>
     <dl id="kunye" class="mt-10 grid grid-cols-3 border-t border-cizgi pt-5 text-sm"><div><dt class="text-slate-500">Sayfa</dt><dd class="font-serif text-xl font-bold">320</dd></div><div><dt class="text-slate-500">İçerik</dt><dd class="font-serif text-xl font-bold">13 bölüm</dd></div><div><dt class="text-slate-500">Boyut</dt><dd class="font-serif text-xl font-bold">16×24 cm</dd></div></dl>
   </div>
@@ -221,12 +222,12 @@ main:focus{outline:none}
     <article id="onokuma" class="mx-auto mt-16 max-w-2xl rounded-lg border border-cizgi bg-kagit p-6 md:p-10">
       <h3 class="text-2xl font-bold">Ön okuma</h3>
       <p id="onNot" class="mt-2 text-sm text-slate-500">Ön sözden: “Kod Yazmaktan Fikir Yönetmeye”</p>
-      <div id="onMetin" class="mt-6 space-y-4 font-serif leading-loose"><p>Yazılım geliştirme dünyası, kod yazmanın ötesine geçerek fikirleri hayata geçirme sanatına dönüşüyor. Claude AI ve GitHub gibi yapay zeka destekli araçların hayatımıza girmesiyle, geliştiricilerin rolü yalnızca satırlar dolusu kod üretmek değil, karmaşık sistemleri tasarlamak ve vizyonu yönetmek haline geldi.</p></div>
+      <div id="onMetin" class="mt-6 space-y-4 font-serif leading-loose"><p>Yazılım geliştirme dünyası, kod yazmanın ötesine geçerek fikirleri hayata geçirme sanatına dönüşüyor. Claude AI ve GitHub gibi yapay zekâ destekli araçların hayatımıza girmesiyle, geliştiricilerin rolü yalnızca satırlar dolusu kod üretmek değil, karmaşık sistemleri tasarlamak ve vizyonu yönetmek haline geldi.</p></div>
     </article>
 
     <div id="bekleme" class="mx-auto mt-16 max-w-2xl rounded-lg bg-lacivert p-6 text-kagit md:p-10">
       <figure class="karakter karakter-bekleme">
-        <img src="assets/IMG_3235.jpeg" width="640" height="853" loading="lazy" decoding="async" alt="Telefonuna bakan 3D karakter" onerror="this.parentElement.hidden=true">
+        <picture><source srcset="assets/karakter-telefon.webp" type="image/webp"><img src="assets/IMG_3235.jpeg" width="640" height="853" loading="lazy" decoding="async" alt="Telefonuna bakan 3D karakter" onerror="this.parentElement.hidden=true"></picture>
       </figure>
       <h3 class="text-2xl font-bold">Bekleme listesi geçici olarak kapalı</h3>
       <p class="mt-2 text-slate-300">ISBN ve bandrol süreci sürüyor. Yayın duyurusu için şu anda ad veya e-posta toplamıyoruz.</p>
@@ -256,9 +257,9 @@ main:focus{outline:none}
   <h2 class="text-3xl font-bold">Kitapta yapacağınız üç proje</h2>
   <p class="mt-3 text-slate-600">Kitap üç uygulama projesiyle biter. Projelerin kodları kitap içerikleri deposunda; şimdiden inceleyebilirsiniz.</p>
   <div class="mt-8 grid gap-5 md:grid-cols-3">
-    <article class="flex flex-col rounded-lg border border-cizgi bg-white p-6"><p class="text-xs font-semibold text-kiremit">Bölüm 11</p><h3 class="mt-2 text-lg font-bold">Portfolyo ve Blog</h3><p class="mt-2 text-sm text-slate-600">Tek dosyalık kişisel sitenizi kurar, GitHub Pages ile ücretsiz yayına alırsınız.</p><p class="mt-4 text-sm"><a class="font-semibold underline" href="https://mehmetcincioglu.github.io/claude-kitap/projeler/proje-01-portfolyo/">Demoyu aç</a> · <a class="font-semibold underline" href="https://github.com/mehmetcincioglu/claude-kitap/tree/main/projeler/proje-01-portfolyo">Kodu gör</a></p></article>
-    <article class="flex flex-col rounded-lg border border-cizgi bg-white p-6"><p class="text-xs font-semibold text-kiremit">Bölüm 12</p><h3 class="mt-2 text-lg font-bold">Veri Analiz Aracı</h3><p class="mt-2 text-sm text-slate-600">Dağınık bir satış tablosunu Python ile temizler ve özetler, Claude API ile kısa bir yönetici raporu yazdırırsınız.</p><p class="mt-4 text-sm"><a class="font-semibold underline" href="https://github.com/mehmetcincioglu/claude-kitap/tree/main/projeler/proje-02-veri-analizi">Kodu gör</a></p></article>
-    <article class="flex flex-col rounded-lg border border-cizgi bg-white p-6"><p class="text-xs font-semibold text-kiremit">Bölüm 13</p><h3 class="mt-2 text-lg font-bold">Kanban Uygulaması</h3><p class="mt-2 text-sm text-slate-600">Görevleri sütunlar arasında taşıyabildiğiniz küçük bir iş takip panosunu Flask ve SQLite ile kurarsınız.</p><p class="mt-4 text-sm"><a class="font-semibold underline" href="https://github.com/mehmetcincioglu/claude-kitap/tree/main/projeler/proje-03-kanban">Kodu gör</a></p></article>
+    <article class="flex flex-col rounded-lg border border-cizgi bg-white p-6"><p class="text-xs font-semibold text-kiremit">Bölüm 11</p><h3 class="mt-2 text-lg font-bold">Portfolyo ve Blog</h3><p class="mt-2 text-sm text-slate-600">Tek dosyalık kişisel sitenizi kurar, GitHub Pages ile ücretsiz yayına alırsınız.</p><p class="mt-4 text-sm"><a class="font-semibold underline" href="https://mehmetcincioglu.github.io/claude-kitap/projeler/proje-01-portfolyo/">Demoyu aç</a> · <a class="font-semibold underline" href="https://github.com/mehmetcincioglu/claude-kitap/tree/main/projeler/proje-01-portfolyo" aria-label="Kodu gör: Portfolyo ve Blog">Kodu gör</a></p></article>
+    <article class="flex flex-col rounded-lg border border-cizgi bg-white p-6"><p class="text-xs font-semibold text-kiremit">Bölüm 12</p><h3 class="mt-2 text-lg font-bold">Veri Analiz Aracı</h3><p class="mt-2 text-sm text-slate-600">Dağınık bir satış tablosunu Python ile temizler ve özetler, Claude API ile kısa bir yönetici raporu yazdırırsınız.</p><p class="mt-4 text-sm"><a class="font-semibold underline" href="https://github.com/mehmetcincioglu/claude-kitap/tree/main/projeler/proje-02-veri-analizi" aria-label="Kodu gör: Veri Analiz Aracı">Kodu gör</a></p></article>
+    <article class="flex flex-col rounded-lg border border-cizgi bg-white p-6"><p class="text-xs font-semibold text-kiremit">Bölüm 13</p><h3 class="mt-2 text-lg font-bold">Kanban Uygulaması</h3><p class="mt-2 text-sm text-slate-600">Görevleri sütunlar arasında taşıyabildiğiniz küçük bir iş takip panosunu Flask ve SQLite ile kurarsınız.</p><p class="mt-4 text-sm"><a class="font-semibold underline" href="https://github.com/mehmetcincioglu/claude-kitap/tree/main/projeler/proje-03-kanban" aria-label="Kodu gör: Kanban Uygulaması">Kodu gör</a></p></article>
   </div>
 </section>
 
@@ -274,7 +275,7 @@ main:focus{outline:none}
   <p class="mt-3 max-w-2xl text-slate-600">Ücretsiz. Üyelik istemez. Okuyun, PDF olarak kaydedin.</p>
     </div>
     <figure class="karakter karakter-kart">
-      <img src="assets/IMG_3233.jpeg" width="640" height="853" loading="lazy" decoding="async" alt="Elinde telefon ve dizüstü bilgisayar tutan 3D karakter" onerror="this.parentElement.hidden=true">
+      <picture><source srcset="assets/karakter-telefon-ve-dizustu.webp" type="image/webp"><img src="assets/IMG_3233.jpeg" width="640" height="853" loading="lazy" decoding="async" alt="Elinde telefon ve dizüstü bilgisayar tutan 3D karakter" onerror="this.parentElement.hidden=true"></picture>
     </figure>
   </div>
   <div id="rehberler"></div>
@@ -318,18 +319,14 @@ Kod: [yapıştır; şifre ve anahtarları sil]
     </ul>
     <p id="istemDurum" class="sr-only" role="status"></p>
   </div>
-  <div style="display:none" id="filtreler" class="mt-8 flex flex-wrap gap-2" role="group" aria-label="Doküman kategorisi"></div>
-  <p style="display:none" id="sayac" class="mt-4 text-sm text-slate-500" aria-live="polite"></p>
-  <ul style="display:none" id="kartlar" class="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></ul>
 </section>
 
 <section id="videolar" class="border-t border-cizgi">
-  <div class="mx-auto max-w-6xl px-5 py-20">
+  <div class="mx-auto max-w-6xl px-5 py-12">
     <h2 class="text-3xl font-bold">Eğitim videoları</h2>
     <p class="mt-3 max-w-2xl text-slate-600">Claude ve GitHub'ı kısa, uygulamalı videolarla anlatıyorum. Yeni videolar <strong>Mehmet ile Yapay Zeka</strong> YouTube kanalında yayımlanıyor.</p>
     <a id="youtubeKanal" href="https://www.youtube.com/@MehmetileYapayZeka" target="_blank" rel="noopener" class="mt-6 inline-flex items-center gap-2 rounded-md bg-kiremit px-6 py-3 font-semibold text-lacivert hover:bg-amber-500"><i data-lucide="youtube" class="h-5 w-5"></i>YouTube kanalına git</a>
     <ul id="videoListesi" class="video-izgara"></ul>
-    <p id="videoNot" class="mt-6 text-slate-600">İlk videolar çok yakında burada olacak. Haberdar olmak için kanala abone olabilirsiniz.</p>
   </div>
 </section>
 
@@ -351,7 +348,7 @@ Kod: [yapıştır; şifre ve anahtarları sil]
       <p class="mt-2 font-medium text-camgobegi">Yazar ve yapay zekâ içerik üreticisi</p>
       <div class="hakkimda-ust">
         <figure class="karakter karakter-cerceve">
-          <img src="assets/IMG_3234.jpeg" width="640" height="853" loading="lazy" decoding="async" alt="Masada dizüstü bilgisayarda çalışan 3D karakter" onerror="this.parentElement.hidden=true">
+          <picture><source srcset="assets/karakter-dizustu.webp" type="image/webp"><img src="assets/IMG_3234.jpeg" width="640" height="853" loading="lazy" decoding="async" alt="Masada dizüstü bilgisayarda çalışan 3D karakter" onerror="this.parentElement.hidden=true"></picture>
         </figure>
         <div><p class="mt-5 font-serif leading-loose">Ben Mehmet Cincioğlu. Yapay zekâ araçlarını öğreniyor, öğrendiklerimi sade bir dille paylaşıyorum. Claude ve GitHub üzerine yazdığım bu rehberi, ilk adımı atmak isteyenlerin elinin altında olsun diye hazırlıyorum.</p></div>
       </div>
@@ -513,39 +510,6 @@ function indir(adi, metin) {
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
 
-/* Doküman filtreleme */
-let secili = 'tumu';
-function ciz() {
-  const liste = DOKUMANLAR.filter(d => secili === 'tumu' || d.kat === secili);
-  $('filtreler').querySelectorAll('button').forEach(b => {
-    const aktif = b.dataset.kat === secili;
-    b.setAttribute('aria-pressed', aktif);
-    b.className = 'rounded-full border px-4 py-2 text-sm font-semibold ' + (aktif ? 'border-lacivert bg-lacivert text-kagit' : 'border-slate-300 bg-white hover:border-lacivert');
-  });
-  $('sayac').textContent = liste.length + ' doküman';
-  $('kartlar').innerHTML = liste.map(d => {
-    const boyut = d.dosya ? 'Dosya' : 'Hazırlanıyor';
-    return `<li class="flex flex-col rounded-lg border border-cizgi bg-white p-6">
-      <div class="flex items-center justify-between gap-2"><i data-lucide="${ROZET[d.kat][1]}" class="h-6 w-6 text-camgobegi"></i>
-      <span class="rounded bg-amber-100 px-2 py-1 text-xs font-semibold text-amber-900">${ROZET[d.kat][0]}, ${boyut}</span></div>
-      <h3 class="mt-4 text-lg font-bold leading-snug">${d.baslik}</h3>
-      <p class="mt-2 flex-1 text-slate-600">${d.aciklama}</p>
-      <div class="mt-5 flex gap-2">
-        <button data-gor="${d.ad}" class="flex-1 rounded-md border-2 border-lacivert px-3 py-2 text-sm font-semibold hover:bg-lacivert hover:text-kagit">Görüntüle</button>
-        <button data-indir="${d.ad}" ${d.dosya ? '' : 'disabled'} class="disabled:cursor-not-allowed disabled:opacity-50 flex-1 rounded-md bg-kiremit px-3 py-2 text-sm font-semibold text-lacivert hover:bg-amber-500">İndir</button>
-      </div></li>`;
-  }).join('');
-  ikonlar();
-}
-$('filtreler').innerHTML = Object.entries(KATEGORILER).map(([k,v]) => `<button type="button" data-kat="${k}">${v}</button>`).join('');
-$('filtreler').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { secili = b.dataset.kat; ciz(); } });
-$('kartlar').addEventListener('click', e => {
-  const b = e.target.closest('button'); if (!b) return;
-  const d = DOKUMANLAR.find(x => x.ad === (b.dataset.gor || b.dataset.indir));
-  if (d.dosya) { window.open(d.dosya, '_blank', 'noopener'); return; }
-  b.dataset.gor ? goster(d.baslik, d.metin) : indir(d.ad + '.txt', d.baslik + '\n\n' + d.metin);
-});
-
 /* Kitap bölümünü içerikten oluştur */
 const temiz = t => String(t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 document.querySelectorAll('[data-k]').forEach(e => e.textContent = KITAP[e.dataset.k]);
@@ -619,7 +583,7 @@ Saklama: duyuru yapılıncaya veya silinmesini isteyinceye kadar.
 Haklarınız: 6698 sayılı Kanun'un 11. maddesindeki haklarınız için iletişim formundan yazabilirsiniz.`;
 /* Videolar: önizleme görseli; oynatıcı yalnızca tıklanınca yüklenir */
 if (VIDEOLAR.length) {
-  $('videoNot').remove();
+  
   $('videoListesi').innerHTML = VIDEOLAR.map(v => `<li class="video-kart"><button type="button" class="video-oynat" data-video="${temiz(v.id)}" aria-label="${temiz(v.baslik)} videosunu oynat"><img src="https://i.ytimg.com/vi/${temiz(v.id)}/hqdefault.jpg" alt="" loading="lazy"><span></span></button><h3>${temiz(v.baslik)}</h3></li>`).join('');
   $('videoListesi').addEventListener('click', e => {
     const b = e.target.closest('[data-video]'); if (!b) return;
@@ -650,10 +614,10 @@ addEventListener('keydown', e => { if (e.key === 'Escape') menuAc(false); });
 addEventListener('load', ikonlar);
 
 $('yil').textContent = new Date().getFullYear();
-ciz();
+ikonlar();
 </script>
-<script src="kutuphane.js?v=4"></script>
-<script data-goatcounter="https://mehmetcincioglu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="kutuphane.js?v=5"></script>
+<script data-goatcounter="https://mehmetcincioglu.goatcounter.com/count" async src="https://gc.zgo.at/count.v5.js" crossorigin="anonymous" integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"></script>
 <script src="olcum.js" defer></script>
 </body>
 </html>
