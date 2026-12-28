@@ -28,6 +28,7 @@ p code,li code{background:#efece4;padding:1px 5px;border-radius:4px}
 .cta{background:#1E293B;color:#FAF9F6;border-radius:10px;padding:22px;margin:40px 0 0}
 .cta h2{color:#FAF9F6;margin-top:0;font-size:21px}
 .cta a{color:#fbbf24}
+.cta .dugme{color:#1E293B}
 .dugme{display:inline-block;background:#d97706;color:#1E293B;padding:11px 18px;border-radius:6px;text-decoration:none;margin-top:6px}
 .kartlar{display:grid;gap:18px}
 @media(min-width:640px){.kartlar{grid-template-columns:1fr 1fr}}
