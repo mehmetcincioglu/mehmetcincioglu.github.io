@@ -2,7 +2,7 @@
 
 Mehmet Cincioğlu: Claude AI ve GitHub kitap sitesi. GitHub Pages ile `main` dalından yayınlanır.
 
-Yayın adresi: https://mehmetcincioglu.github.io/
+Yayın adresi: https://mehmetcincioglu.com/
 
 ## Dosyalar
 

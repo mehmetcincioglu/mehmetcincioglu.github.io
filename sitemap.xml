@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://mehmetcincioglu.github.io/</loc>
+    <loc>https://mehmetcincioglu.com/</loc>
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://mehmetcincioglu.github.io/blog/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://mehmetcincioglu.github.io/blog/claude-ile-ilk-sitenizi-yayinlayin/</loc>
+    <loc>https://mehmetcincioglu.com/blog/</loc>
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://mehmetcincioglu.github.io/blog/claude-modelleri/</loc>
+    <loc>https://mehmetcincioglu.com/blog/claude-ile-ilk-sitenizi-yayinlayin/</loc>
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://mehmetcincioglu.github.io/claude-kitap/</loc>
+    <loc>https://mehmetcincioglu.com/blog/claude-modelleri/</loc>
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://mehmetcincioglu.github.io/rehber/ilk-web-sitesi/</loc>
+    <loc>https://mehmetcincioglu.com/claude-kitap/</loc>
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://mehmetcincioglu.github.io/rehber/github-pages-yayinlama/</loc>
+    <loc>https://mehmetcincioglu.com/rehber/ilk-web-sitesi/</loc>
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://mehmetcincioglu.github.io/rehber/claude-ile-hata-ayiklama/</loc>
+    <loc>https://mehmetcincioglu.com/rehber/github-pages-yayinlama/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://mehmetcincioglu.com/rehber/claude-ile-hata-ayiklama/</loc>
     <lastmod>2026-12-28</lastmod>
   </url>
 </urlset>

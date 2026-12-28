@@ -75,7 +75,7 @@ document.getElementById('rehberler').addEventListener('click', e => {
   const b = e.target.closest('[data-rehber]'); if (!b) return;
   const r = REHBERLER[b.dataset.rehber];
   govde.innerHTML = `<h2 id="okuBaslik" tabindex="-1" autofocus>${r.ad}</h2>${r.metin}`;
-  alan.innerHTML = `<h2>${r.ad}</h2>${r.metin}<p><br>Mehmet Cincioğlu · mehmetcincioglu.github.io</p>`;
+  alan.innerHTML = `<h2>${r.ad}</h2>${r.metin}<p><br>Mehmet Cincioğlu · mehmetcincioglu.com</p>`;
   pencere.showModal(); pencere.scrollTop = 0;
 });
 pencere.querySelector('.oku-yazdir').onclick = () => { hazirla(); window.print(); };
