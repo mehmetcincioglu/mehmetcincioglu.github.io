@@ -60,7 +60,7 @@ background:repeating-linear-gradient(90deg,#fdfcf8 0 2px,#d9d4c7 2px 3px); }
 </style>
 <style>
 .karakter{margin:0}
-.karakter img{display:block;width:100%;height:auto}
+.karakter img,.karakter video{display:block;width:100%;height:auto}
 .karakter-cerceve{max-width:300px;margin:1.5rem auto 0;overflow:hidden;border-radius:20px;border:1px solid rgba(30,41,59,.08);background:#F6F3EE;box-shadow:0 18px 40px -20px rgba(30,41,59,.35)}
 .hakkimda-ust{display:flex;flex-direction:column}
 .hakkimda-ust .karakter{order:-1}
@@ -81,7 +81,9 @@ mask-composite:intersect}
 .karakter-kart{flex-basis:300px}
 }
 .karakter-bekleme{max-width:210px;margin:-1rem auto .5rem}
-.karakter-bekleme img{-webkit-mask-image:linear-gradient(to right,transparent,#000 28%,#000 72%,transparent),linear-gradient(to bottom,transparent,#000 22%,#000 82%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 28%,#000 72%,transparent),linear-gradient(to bottom,transparent,#000 22%,#000 82%,transparent);mask-composite:intersect}
+.karakter-bekleme .karakter-sabit{display:none}
+@media (prefers-reduced-motion:reduce){.karakter-bekleme video{display:none}.karakter-bekleme .karakter-sabit{display:block}}
+.karakter-bekleme img,.karakter-bekleme video{-webkit-mask-image:linear-gradient(to right,transparent,#000 28%,#000 72%,transparent),linear-gradient(to bottom,transparent,#000 22%,#000 82%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 28%,#000 72%,transparent),linear-gradient(to bottom,transparent,#000 22%,#000 82%,transparent);mask-composite:intersect}
 html:has(#onsozPencere[open]){overflow:hidden}
 #onsozPencere{width:min(92vw,640px);max-height:88vh;max-height:88dvh;padding:0;border:0;border-radius:14px;background:#FDFBF6;color:#1E293B;overflow:auto;overscroll-behavior:contain;box-shadow:0 30px 70px -20px rgba(15,23,42,.6)}
 #onsozPencere::backdrop{background:rgba(15,23,42,.6)}
@@ -227,7 +229,8 @@ main:focus{outline:none}
 
     <div id="bekleme" class="mx-auto mt-16 max-w-2xl rounded-lg bg-lacivert p-6 text-kagit md:p-10">
       <figure class="karakter karakter-bekleme">
-        <picture><source srcset="assets/karakter-telefon.webp" type="image/webp"><img src="assets/IMG_3235.jpeg" width="640" height="853" loading="lazy" decoding="async" alt="Telefonuna bakan 3D karakter" onerror="this.parentElement.hidden=true"></picture>
+        <video autoplay muted loop playsinline preload="auto" poster="assets/karakter-telefon.webp" width="768" height="1024" aria-label="Telefonuna bakan 3D karakter"><source src="assets/karakter-telefon.mp4" type="video/mp4"></video>
+        <picture class="karakter-sabit"><source srcset="assets/karakter-telefon.webp" type="image/webp"><img src="assets/IMG_3235.jpeg" width="640" height="853" loading="lazy" decoding="async" alt="Telefonuna bakan 3D karakter" onerror="this.parentElement.hidden=true"></picture>
       </figure>
       <h3 class="text-2xl font-bold">Bekleme listesi geçici olarak kapalı</h3>
       <p class="mt-2 text-slate-300">ISBN ve bandrol süreci sürüyor. Yayın duyurusu için şu anda ad veya e-posta toplamıyoruz.</p>
