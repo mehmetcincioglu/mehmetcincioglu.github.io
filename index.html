@@ -217,6 +217,37 @@ html:not([data-tema=a]) .dekor{opacity:.35}
 /* Hareket yalnızca destekleniyorsa açılır; 4 sn içinde betik çalışmazsa her şey görünür kalır. */
 (function(){var d=document.documentElement;if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.classList.add('hareket');setTimeout(function(){if(!d.classList.contains('hareket-hazir'))d.classList.remove('hareket')},4000)})();
 </script>
+
+<style id="video-gunluk">
+/* Videolar: küçük resim + YouTube bağlantısı (oynatıcı gömülmez) */
+.video-izgara{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.video-izgara.uzun{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.video-bag{display:flex;flex-direction:column;height:100%;color:inherit}
+.video-bag:focus-visible{outline:3px solid var(--ikinci,#0E7490);outline-offset:3px}
+.video-resim{position:relative;display:block;aspect-ratio:16/9;background:#0f1628;overflow:hidden}
+.video-resim.kisa{aspect-ratio:9/16}
+.video-resim img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
+.video-bag:hover .video-resim img{transform:scale(1.04)}
+.video-resim span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:#C8461F;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px -6px rgba(0,0,0,.5)}
+.video-resim span::after{content:"";margin-left:5px;border-left:18px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent}
+html[data-tema] .video-resim span{background:var(--vz)}
+.video-bilgi{display:flex;flex-direction:column;gap:.35rem;padding:.875rem 1rem}
+.video-bilgi strong{font-size:.95rem;line-height:1.4;font-weight:700}
+.video-bilgi time{font-size:.8125rem;color:#64748B}
+@media (prefers-reduced-motion:reduce){.video-resim img{transition:none}.video-bag:hover .video-resim img{transform:none}}
+/* Yayın günlüğü */
+.gunluk{margin-top:1.25rem;padding-left:1.5rem;border-left:2px solid var(--cizgi,#E5E1D8)}
+.gunluk li{position:relative;padding-bottom:1.25rem}
+.gunluk li:last-child{padding-bottom:0}
+.gunluk li::before{content:"";position:absolute;left:calc(-1.5rem - 6px);top:.3rem;width:10px;height:10px;border-radius:50%;background:var(--vz,#C8461F)}
+.gunluk time{display:block;font-size:.8125rem;font-weight:600;color:var(--vy,#B23C17)}
+.gunluk p{margin-top:.25rem;line-height:1.6}
+/* Alt bilgideki sosyal hesaplar */
+.sosyal{display:flex;flex-wrap:wrap;justify-content:center;gap:.25rem 1.5rem;margin-bottom:.75rem}
+.sosyal a{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:0 .25rem;color:#E2E8F0;font-weight:600}
+.sosyal a:hover{color:#fff;text-decoration:underline}
+.sosyal svg{width:20px;height:20px}
+</style>
 </head>
 <body class="antialiased">
 <a class="atla" href="#ust">İçeriğe geç</a>
@@ -392,7 +423,8 @@ Kod: [yapıştır; şifre ve anahtarları sil]
     <h2 class="text-3xl font-bold">Eğitim videoları</h2>
     <p class="mt-3 max-w-2xl text-slate-600">Claude ve GitHub'ı kısa, uygulamalı videolarla anlatıyorum. Yeni videolar <strong>Mehmet ile Yapay Zeka</strong> YouTube kanalında yayımlanıyor.</p>
     <a id="youtubeKanal" href="https://www.youtube.com/@MehmetileYapayZeka" target="_blank" rel="noopener" class="mt-6 inline-flex items-center gap-2 rounded-md bg-kiremit px-6 py-3 font-semibold text-lacivert hover:bg-amber-500"><i data-lucide="youtube" class="h-5 w-5"></i>YouTube kanalına git</a>
-    <ul id="videoListesi" class="video-izgara"></ul>
+    <div id="uzunAlan" hidden><h3 class="mt-10 text-xl font-bold">Eğitimler</h3><ul id="uzunListe" class="video-izgara uzun"></ul></div>
+    <div id="kisaAlan" hidden><h3 class="mt-10 text-xl font-bold">Kısa videolar</h3><ul id="kisaListe" class="video-izgara"></ul></div>
   </div>
 </section>
 
@@ -403,6 +435,25 @@ Kod: [yapıştır; şifre ve anahtarları sil]
     <div class="mt-8 grid gap-5 md:grid-cols-2">
       <article class="flex flex-col rounded-lg border border-cizgi bg-white p-6"><p class="text-xs font-semibold text-kiremit">Rehber</p><h3 class="mt-2 text-lg font-bold"><a class="underline" href="blog/claude-ile-ilk-sitenizi-yayinlayin/">Claude ile ilk web sayfanızı GitHub Pages'te ücretsiz yayınlayın</a></h3><p class="mt-2 text-sm text-slate-600">Claude'a tek dosyalık bir sayfa yazdırıp altı adımda ücretsiz yayına alın.</p></article>
       <article class="flex flex-col rounded-lg border border-cizgi bg-white p-6"><p class="text-xs font-semibold text-kiremit">İnfografik</p><h3 class="mt-2 text-lg font-bold"><a class="underline" href="blog/claude-modelleri/">Claude modelleri: hangisi ne işe yarar?</a></h3><p class="mt-2 text-sm text-slate-600">Fable, Opus, Sonnet ve Haiku tek görselde.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="yazar-notu" class="border-t border-cizgi">
+  <div class="mx-auto grid max-w-6xl gap-12 px-5 py-20 md:grid-cols-2">
+    <div>
+      <h2 class="text-3xl font-bold">Yazar notu</h2>
+      <p class="mt-5 font-serif leading-loose">Kendi web sitemi Claude ve GitHub ile kurdum. Bu süreçte öğrendiklerimi, sıfırdan başlamak isteyenler için adım adım bir rehbere dönüştürmek istedim. Claude AI ve GitHub kitabı bu isteğin sonucudur.</p>
+      <p class="mt-4 font-serif leading-loose">Kitap şu anda baskı öncesi hazırlık aşamasındadır. Yayın sürecindeki önemli adımları yayın günlüğünde kısaca paylaşıyorum. Kitap çıktığında duyuruyu bu sayfada ve YouTube kanalımda yapacağım.</p>
+    </div>
+    <div>
+      <h3 class="text-xl font-bold">Yayın günlüğü</h3>
+      <ol class="gunluk">
+        <li><time datetime="2026-12-31">31 Aralık 2026</time><p>Sitenin görünümünü kitabın kapak renkleriyle yeniledim.</p></li>
+        <li><time datetime="2026-12-28">28 Aralık 2026</time><p>Site artık mehmetcincioglu.com adresinde.</p></li>
+        <li><time datetime="2026-12-25">25 Aralık 2026</time><p>Mehmet ile Yapay Zeka YouTube kanalını açtım ve ilk kısa videoyu yayımladım.</p></li>
+        <li><time datetime="2026-12-25">25 Aralık 2026</time><p>Kitap için yayınevlerine başvurmaya başladım.</p></li>
+      </ol>
     </div>
   </div>
 </section>
@@ -447,6 +498,10 @@ Kod: [yapıştır; şifre ve anahtarları sil]
 </main>
 
 <footer class="bg-lacivert px-5 py-10 text-center text-sm text-slate-300">
+  <nav class="sosyal" aria-label="Sosyal hesaplar">
+    <a href="https://www.youtube.com/@MehmetileYapayZeka" target="_blank" rel="noopener me"><i data-lucide="youtube"></i>YouTube</a>
+    <a href="https://github.com/mehmetcincioglu" target="_blank" rel="noopener me"><i data-lucide="github"></i>GitHub</a>
+  </nav>
   <p>© <span id="yil"></span> Mehmet Cincioğlu</p>
   <p class="mt-2">Bu site ve kitap bağımsızdır; Anthropic veya GitHub ile resmî bir bağı yoktur.</p>
 </footer>
@@ -501,7 +556,7 @@ https://mehmetcincioglu.com</p>
 
 <script>
 /* Lucide 0.462.0 simgeleri (ISC lisansı). Yalnızca sitede kullanılanlar; dış sunucudan yüklenmez. */
-window.lucide={i:{"bell":"<path d=\"M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9\"/><path d=\"M10.3 21a1.94 1.94 0 0 0 3.4 0\"/>","check":"<path d=\"M20 6 9 17l-5-5\"/>","clock":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><polyline points=\"12 6 12 12 16 14\"/>","copy":"<rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\"/><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"/>","file-text":"<path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M10 9H8\"/><path d=\"M16 13H8\"/><path d=\"M16 17H8\"/>","menu":"<line x1=\"4\" x2=\"20\" y1=\"12\" y2=\"12\"/><line x1=\"4\" x2=\"20\" y1=\"6\" y2=\"6\"/><line x1=\"4\" x2=\"20\" y1=\"18\" y2=\"18\"/>","newspaper":"<path d=\"M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2\"/><path d=\"M18 14h-8\"/><path d=\"M15 18h-5\"/><path d=\"M10 6h8v4h-8V6Z\"/>","youtube":"<path d=\"M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17\"/><path d=\"m10 15 5-3-5-3z\"/>","presentation":"<path d=\"M2 3h20\"/><path d=\"M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3\"/><path d=\"m7 21 5-5 5 5\"/>","clipboard-list":"<rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\"/><path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\"/><path d=\"M12 11h4\"/><path d=\"M12 16h4\"/><path d=\"M8 11h.01\"/><path d=\"M8 16h.01\"/>"},createIcons(){document.querySelectorAll("i[data-lucide]").forEach(e=>{const n=e.getAttribute("data-lucide"),b=this.i[n];if(!b)return;const v=document.createElementNS("http://www.w3.org/2000/svg","svg");[["xmlns","http://www.w3.org/2000/svg"],["width","24"],["height","24"],["viewBox","0 0 24 24"],["fill","none"],["stroke","currentColor"],["stroke-width","2"],["stroke-linecap","round"],["stroke-linejoin","round"],["aria-hidden","true"]].forEach(([k,x])=>v.setAttribute(k,x));v.setAttribute("class",("lucide lucide-"+n+" "+(e.getAttribute("class")||"")).trim());v.innerHTML=b;e.replaceWith(v);});}};
+window.lucide={i:{"bell":"<path d=\"M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9\"/><path d=\"M10.3 21a1.94 1.94 0 0 0 3.4 0\"/>","check":"<path d=\"M20 6 9 17l-5-5\"/>","clock":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><polyline points=\"12 6 12 12 16 14\"/>","copy":"<rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\"/><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"/>","file-text":"<path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M10 9H8\"/><path d=\"M16 13H8\"/><path d=\"M16 17H8\"/>","menu":"<line x1=\"4\" x2=\"20\" y1=\"12\" y2=\"12\"/><line x1=\"4\" x2=\"20\" y1=\"6\" y2=\"6\"/><line x1=\"4\" x2=\"20\" y1=\"18\" y2=\"18\"/>","newspaper":"<path d=\"M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2\"/><path d=\"M18 14h-8\"/><path d=\"M15 18h-5\"/><path d=\"M10 6h8v4h-8V6Z\"/>","github":"<path d=\"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4\"/><path d=\"M9 18c-4.51 2-5-2-7-2\"/>","youtube":"<path d=\"M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17\"/><path d=\"m10 15 5-3-5-3z\"/>","presentation":"<path d=\"M2 3h20\"/><path d=\"M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3\"/><path d=\"m7 21 5-5 5 5\"/>","clipboard-list":"<rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\"/><path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\"/><path d=\"M12 11h4\"/><path d=\"M12 16h4\"/><path d=\"M8 11h.01\"/><path d=\"M8 16h.01\"/>"},createIcons(){document.querySelectorAll("i[data-lucide]").forEach(e=>{const n=e.getAttribute("data-lucide"),b=this.i[n];if(!b)return;const v=document.createElementNS("http://www.w3.org/2000/svg","svg");[["xmlns","http://www.w3.org/2000/svg"],["width","24"],["height","24"],["viewBox","0 0 24 24"],["fill","none"],["stroke","currentColor"],["stroke-width","2"],["stroke-linecap","round"],["stroke-linejoin","round"],["aria-hidden","true"]].forEach(([k,x])=>v.setAttribute(k,x));v.setAttribute("class",("lucide lucide-"+n+" "+(e.getAttribute("class")||"")).trim());v.innerHTML=b;e.replaceWith(v);});}};
 </script>
 <script>
 /* ================= KİTAP İÇERİĞİ: yalnızca burayı düzenleyin ================= */
@@ -558,10 +613,6 @@ const DOKUMANLAR = [
     metin:'Amacım: ..............................\nOkuyacak kişi: .......................\nVermem gereken bilgi: ................\nİstemediğim şey: .....................\nSonucun biçimi: ......................\n\nİlk yanıttan sonra neyi değiştirdim?\n......................................' },
   { kat:'kagit', ad:'ilk-depo-kontrol-listesi', baslik:'İlk Depo Kontrol Listesi', aciklama:'Yayınlamadan önce gözden geçirin.', dosya:'',
     metin:'[ ] Depoya anlaşılır bir ad verdim.\n[ ] README dosyası ekledim.\n[ ] Şifre veya anahtar yüklemedim.\n[ ] Kişisel veri içeren dosya yok.\n[ ] Commit mesajlarım değişikliği anlatıyor.\n[ ] Yayın bağlantısını telefonda denedim.' }
-];
-/* VİDEOLAR: yeni video çıkınca buraya ekleyin. id = YouTube adresindeki kimlik (shorts/ sonrası) */
-const VIDEOLAR = [
-  // { id:'abcDEF12345', baslik:'Claude ile ilk istem' },
 ];
 const KATEGORILER = { tumu:'Tümü', rehber:'Rehberler', sunum:'Sunumlar', kagit:'Çalışma Kâğıtları' };
 const ROZET = { rehber:['Rehber','file-text'], sunum:['Sunum','presentation'], kagit:['Çalışma kâğıdı','clipboard-list'] };
@@ -641,25 +692,29 @@ formBagla('form', 'formDurum', AYARLAR.mesajAdresi, 'Mesajınız iletildi.');
 const KVKK = `Veri sorumlusu: Mehmet Cincioğlu.
 İşlenen veriler: ad soyad, e-posta adresi ve iletişim formuna yazdığınız mesaj.
 Ziyaret istatistikleri: çerez kullanmayan GoatCounter hizmetiyle sayfa ve düğme kullanımı sayılır.
-Videolar: önizleme görselleri YouTube sunucularından gelir; bir videoyu başlattığınızda YouTube (Google) oynatıcısı yüklenir.
+Videolar: önizleme görselleri YouTube (Google) sunucularından gelir; bir videoya tıkladığınızda YouTube'un sitesine geçersiniz.
 Amaç: kitabın yayın duyurusunu göndermek ve mesajınızı yanıtlamak.
 Toplama yöntemi ve hukuki sebep: bu sitedeki formlar; açık rızanız ve talebinizin yanıtlanması.
 Aktarım: form verileri, yurt dışında (ABD) bulunan Formspree hizmeti üzerinden iletilir.
 Barındırma: site, yurt dışında (ABD) bulunan GitHub Pages hizmetinde yayımlanır; GitHub güvenlik amacıyla ziyaretçilerin IP adresini kaydedebilir.
 Saklama: duyuru yapılıncaya veya silinmesini isteyinceye kadar.
 Haklarınız: 6698 sayılı Kanun'un 11. maddesindeki haklarınız için iletişim formundan yazabilirsiniz.`;
-/* Videolar: önizleme görseli; oynatıcı yalnızca tıklanınca yüklenir */
-if (VIDEOLAR.length) {
-  
-  $('videoListesi').innerHTML = VIDEOLAR.map(v => `<li class="video-kart"><button type="button" class="video-oynat" data-video="${temiz(v.id)}" aria-label="${temiz(v.baslik)} videosunu oynat"><img src="https://i.ytimg.com/vi/${temiz(v.id)}/hqdefault.jpg" alt="" loading="lazy"><span></span></button><h3>${temiz(v.baslik)}</h3></li>`).join('');
-  $('videoListesi').addEventListener('click', e => {
-    const b = e.target.closest('[data-video]'); if (!b) return;
-    const f = document.createElement('iframe');
-    f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.dataset.video)}?autoplay=1&rel=0`;
-    f.title = b.getAttribute('aria-label'); f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
-    b.replaceWith(f);
-  });
+/* Videolar: kanalın herkese açık son videoları videolar.json dosyasından gelir.
+   Dosyayı .github/workflows/videolar.yml günde altı kez YouTube RSS akışından günceller.
+   Oynatıcı gömülmez; karta tıklayınca video YouTube'da açılır. */
+const KAPAK = id => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+const tarihYaz = t => { const d = new Date(t + 'T12:00:00'); return isNaN(d) ? '' : d.toLocaleDateString('tr-TR', { day:'numeric', month:'long', year:'numeric' }); };
+function videoKart(v) {
+  const kisa = v.tur === 'shorts';
+  const adres = kisa ? `https://www.youtube.com/shorts/${v.id}` : `https://www.youtube.com/watch?v=${v.id}`;
+  return `<li class="video-kart"><a class="video-bag" href="${adres}" target="_blank" rel="noopener"><span class="video-resim${kisa ? ' kisa' : ''}"><img src="${KAPAK(v.id)}" alt="" loading="lazy" decoding="async"><span aria-hidden="true"></span></span><span class="video-bilgi"><strong>${temiz(v.baslik)}</strong><time datetime="${v.tarih}">${tarihYaz(v.tarih)}</time><span class="sr-only"> (YouTube'da açılır)</span></span></a></li>`;
 }
+fetch('videolar.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : null).then(d => {
+  const liste = (d && Array.isArray(d.videolar) ? d.videolar : []).filter(v => v && /^[A-Za-z0-9_-]{11}$/.test(v.id) && /^\d{4}-\d{2}-\d{2}$/.test(v.tarih));
+  const uzun = liste.filter(v => v.tur !== 'shorts').slice(0, 3), kisa = liste.filter(v => v.tur === 'shorts').slice(0, 4);
+  if (uzun.length) { $('uzunListe').innerHTML = uzun.map(videoKart).join(''); $('uzunAlan').hidden = false; }
+  if (kisa.length) { $('kisaListe').innerHTML = kisa.map(videoKart).join(''); $('kisaAlan').hidden = false; }
+}).catch(() => {});
 document.querySelectorAll('[data-kvkk]').forEach(b => b.onclick = () => goster('Aydınlatma metni', KVKK));
 if (!KITAP.yorumlar.length) ['yorumBaslik','yorumNot','yorumlar'].forEach(i => $(i).remove());
 else $('yorumlar').innerHTML = KITAP.yorumlar.map(y => `<figure class="rounded-lg border border-cizgi bg-kagit p-6"><blockquote class="font-serif italic leading-loose">${temiz(y.metin)}</blockquote><figcaption class="mt-4 text-sm font-semibold">${temiz(y.kisi)}, ${temiz(y.unvan)}</figcaption></figure>`).join('');

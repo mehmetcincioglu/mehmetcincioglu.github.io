@@ -1,0 +1,39 @@
+name: Video listesini güncelle
+
+# YouTube kanalındaki herkese açık son videoları günde altı kez okur.
+# Yeni video varsa videolar.json dosyasını günceller; site bu dosyayı gösterir.
+on:
+  schedule:
+    - cron: "17 */4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: video-listesi
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Videoları oku
+        run: python3 .github/scripts/videolar.py videolar.json
+      - name: Değişiklik varsa kaydet ve yayınla
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if git diff --quiet -- videolar.json; then
+            echo "Yeni video yok."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add videolar.json
+          git commit -m "Video listesini güncelle"
+          git push
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" >/dev/null || echo "Sayfa yeniden oluşturma isteği gönderilemedi; GitHub kendisi yayınlayacak."
